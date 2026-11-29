@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-11-28",
+  "lastChecked": "2026-11-29",
   "items": [
     {
       "id": "pmid-42486794",
@@ -13223,6 +13223,23 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43101138/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-11-28T12:58:05.340Z"
+    },
+    {
+      "id": "pmid-43105075",
+      "pmid": "43105075",
+      "doi": "10.2147/DDDT.S629041",
+      "title": "Comparison of Perioperative Remimazolam and Propofol for Short-Term Postoperative Fatigue Syndrome After Laparoscopic Liver Cancer Resection.",
+      "category": "Hepatology",
+      "source": "Drug design, development and therapy",
+      "summary": "To compare the effects of perioperative remimazolam and propofol for anesthesia induction and maintenance on short-term postoperative fatigue syndrome (POFS) in patients undergoing laparoscopic liver cancer resection. In this single-centre, randomised, single-blind study. Ninety-two patients aged 18-65 years (BMI 18-28 kg/m 2 ; ASA I-III) scheduled for elective laparoscopic liver cancer resection (January 2025-Aug…",
+      "fullDetails": "To compare the effects of perioperative remimazolam and propofol for anesthesia induction and maintenance on short-term postoperative fatigue syndrome (POFS) in patients undergoing laparoscopic liver cancer resection. In this single-centre, randomised, single-blind study. Ninety-two patients aged 18-65 years (BMI 18-28 kg/m 2 ; ASA I-III) scheduled for elective laparoscopic liver cancer resection (January 2025-August 2025) were randomly assigned to the remimazolam group (Group R, n=46) or propofol group (Group P, n=46). Group R received remimazolam 0.2 mg/kg for induction and 0.4-1.2 mg/kg/h for maintenance; Group P received propofol 1.5-2.0 mg/kg for induction and 4-6 mg/kg/h for maintenance. Other anesthetic management was identical. Heart rate, mean arterial pressure, and oxygen saturation were recorded at predefined perioperative time points. Pain (VAS), fatigue (Christensen Postoperative Fatigue Scale), and recovery quality (QoR-15) were assessed preoperatively (D0) and on postoperative days 1 (D1) and 3 (D3). Recovery and sedation (Riker SAS) were also evaluated. VAS scores did not differ between groups at D0, D1, or D3 (P>0.05). Baseline fatigue scores were comparable, but Group R had significantly lower fatigue scores at D1 and D3 (P<0.05). QoR-15 scores were higher in Group R on D1 (P<0.05) but similar at D3. Recovery time, extubation time, and PACU stay were comparable. No serious adverse events or intraoperative awareness occurred. Intraoperative hypotension and sinus bradycardia were less frequent in Group R (P<0.05). Postoperative complications were similar between groups. Perioperative remimazolam reduces short-term POFS severity and enhances early postoperative recovery compared with propofol. Many people feel very tired after liver cancer surgery. This short-term postoperative fatigue can slow recovery, delay movement, and reduce quality of life. Doctors believe that the type of anaesthesia used during surgery may influence how tired patients feel afterward. However, not very much is known about how different anaesthetic drugs affect this early fatigue. In this study, we compared two commonly used anaesthetics—remimazolam and propofol—in adults undergoing laparoscopic liver cancer surgery. We randomly assigned 92 patients to receive one of the two drugs during surgery. We then measured their pain, fatigue levels, recovery quality, and any side effects during the first three days after surgery. Patients who received remimazolam reported less fatigue and better overall recovery on the first day after surgery. They also experienced fewer episodes of low blood pressure and slow heart rate during the operation. Pain levels and overall complication rates were similar between groups. These results suggest that choosing remimazolam may help reduce early postoperative fatigue and support smoother recovery after liver cancer surgery.",
+      "practicalTakeaways": [],
+      "date": "2026 11 28",
+      "status": "Clinical trial",
+      "references": "Drug design, development and therapy · 2026 11 28 · PMID: 43105075 · DOI: 10.2147/DDDT.S629041",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43105075/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-11-29T13:21:58.426Z"
     }
   ]
 }
