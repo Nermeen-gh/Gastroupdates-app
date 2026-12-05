@@ -56,12 +56,3 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh issue close "${{ github.event.issue.number }}" --comment "All pending articles have been reviewed."
-
-  generate_infographics:
-    needs: approve
-    if: needs.approve.outputs.approved_count != '0'
-    uses: ./.github/workflows/generate-approved-infographics.yml
-    with:
-      pmid: ${{ needs.approve.outputs.approved_pmids }}
-      dry_run: false
-    secrets: inherit
