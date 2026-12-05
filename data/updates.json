@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-04",
+  "lastChecked": "2026-12-05",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14076,6 +14076,23 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-04T05:11:51.003Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
+    },
+    {
+      "id": "pmid-43135271",
+      "pmid": "43135271",
+      "doi": "10.3389/fimmu.2026.1941587",
+      "title": "Observed outcomes and safety of cyclophosphamide induction therapy in refractory Crohn's disease: a systematic review and meta-analysis of single-arm evidence.",
+      "category": "Gastroenterology",
+      "source": "Frontiers in immunology",
+      "summary": "Crohn's disease (CD) is a chronic immune-mediated inflammatory bowel disease. Intravenous cyclophosphamide (CYC) has been used as salvage induction therapy in selected patients with refractory CD, but the evidence is limited to small uncontrolled studies. To summarize observed post-treatment clinical remission, clinical response, extra-intestinal manifestation (EIM) outcomes, and safety after CYC induction therapy…",
+      "fullDetails": "Crohn's disease (CD) is a chronic immune-mediated inflammatory bowel disease. Intravenous cyclophosphamide (CYC) has been used as salvage induction therapy in selected patients with refractory CD, but the evidence is limited to small uncontrolled studies. To summarize observed post-treatment clinical remission, clinical response, extra-intestinal manifestation (EIM) outcomes, and safety after CYC induction therapy in refractory CD. This systematic review was reported in accordance with PRISMA 2020. Seven eligible reports covering six studies were included. After accounting for an earlier report of an expanded cohort and retaining one report for narrative synthesis only, five independent cohorts comprising 85 patients were included in the quantitative synthesis. Observed single-arm proportions were pooled using logit-transformed inverse-variance random-effects models. Leave-one-out and alternative-model sensitivity analyses were performed. The pooled observed remission proportion was 56% (95% CI 30%-79%), and the pooled observed response proportion was 76% (95% CI 65%-85%). In exploratory study-level analyses, remission was lower in TNF inhibitor-refractory than in non-TNF-refractory cohorts (30% vs 74%; p<0.001), whereas the observed response proportions remained 74% and 83%, respectively, with no significant subgroup difference (p=0.4505). The pooled observed EIM remission proportion was 50% (95% CI 10%-90%). In four cohorts with an explicit unique-patient safety numerator, 35 of 76 patients experienced at least one adverse event; the pooled proportion was 29% (95% CI 6%-71%). CYC induction was followed by clinically relevant short-term improvement in a proportion of selected patients, including a 74% observed response proportion in TNF inhibitor-refractory cohorts. These findings do not establish efficacy but identify a potential treatment signal in highly refractory disease. CYC should not be used routinely; however, it may retain a closely monitored, individualized salvage role after multiple treatment failures or when preferred advanced therapies are unavailable or unsuitable.",
+      "practicalTakeaways": [],
+      "date": "2026 12 04",
+      "status": "Evidence review",
+      "references": "Frontiers in immunology · 2026 12 04 · PMID: 43135271 · DOI: 10.3389/fimmu.2026.1941587",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135271/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-05T13:18:20.355Z"
     }
   ]
 }
