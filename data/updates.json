@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-06",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14093,6 +14093,23 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135271/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-05T13:18:20.355Z"
+    },
+    {
+      "id": "pmid-43140526",
+      "pmid": "43140526",
+      "doi": "10.3389/fmed.2026.1964694",
+      "title": "Associations of Helicobacter pylori infection across the cardiometabolic and steatotic liver disease spectrum: an umbrella review with targeted reanalysis of selected source reviews.",
+      "category": "Hepatology",
+      "source": "Frontiers in medicine",
+      "summary": "Whether H. pylori infection is associated with cardiometabolic and steatotic liver diseases remains uncertain. We searched five information sources from inception to July 12, 2026, for systematic reviews with meta-analyses; no language restriction was applied during searching, but non-English reports were excluded at screening. For five ratio-measure outcomes, we reanalyzed study-level data from one selected sourc…",
+      "fullDetails": "Whether H. pylori infection is associated with cardiometabolic and steatotic liver diseases remains uncertain. We searched five information sources from inception to July 12, 2026, for systematic reviews with meta-analyses; no language restriction was applied during searching, but non-English reports were excluded at screening. For five ratio-measure outcomes, we reanalyzed study-level data from one selected source review per outcome with extractable data (searches ending 2016-2023), using restricted maximum-likelihood random-effects models with Hartung-Knapp adjustment, prediction intervals, bias diagnostics, Ioannidis credibility criteria (classes I, convincing, to IV, weak), and an exploratory GRADE-based certainty assessment. Sensitivity analyses addressed the model, unit of analysis, adjustment, and source-review choice. ROBIS rated 30 of 37 reviews at high risk of bias, and all had critically low confidence on AMSTAR 2, a tool designed for intervention reviews. H. pylori infection was associated with prevalent nonalcoholic fatty liver disease [NAFLD; odds ratio (OR): 1.28; 95% confidence interval (CI): 1.14-1.44], prevalent metabolic dysfunction-associated steatotic liver disease (MASLD; OR: 1.12; 95% CI: 1.02-1.22), diabetes of any type (OR: 1.27; 95% CI: 1.09-1.47; type 2 diabetes, 1.43), metabolic syndrome (source-defined ratio, 1.34; 95% CI: 1.16-1.54), and hypertension (OR: 1.35; 95% CI: 1.04-1.76). Prediction intervals included 1.0 for four outcomes, so effects in new settings could be null. Most estimates were crude or of uncertain adjustment status, and adjustment attenuated the NAFLD association (OR: 1.21). No outcome met class I. NAFLD met class II criteria under the conventional DerSimonian-Laird model but class III under the primary model, under which no outcome exceeded class III; estimates and classes also changed with newer source reviews. The liver syntheses shared most primary studies (corrected covered area, 65.6%), and the published insulin-resistance estimate could not be reproduced. Certainty was very low throughout, and eradication evidence was inconsistent. Associations were modest, heterogeneous, and based largely on overlapping, inconsistently adjusted cross-sectional evidence; NAFLD's higher credibility class does not indicate a stronger or causal association. In our interpretation, current evidence does not support testing for or eradicating H. pylori solely for a metabolic indication. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261435859, PROSPERO, identifier CRD420261435859.",
+      "practicalTakeaways": [],
+      "date": "2026 12 05",
+      "status": "Evidence review",
+      "references": "Frontiers in medicine · 2026 12 05 · PMID: 43140526 · DOI: 10.3389/fmed.2026.1964694",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140526/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-06T13:28:01.960Z"
     }
   ]
 }
