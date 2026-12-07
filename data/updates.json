@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-06",
+  "lastChecked": "2026-12-07",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14110,6 +14110,40 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140526/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-06T13:28:01.960Z"
+    },
+    {
+      "id": "pmid-43145150",
+      "pmid": "43145150",
+      "doi": "10.1007/s00423-026-04217-w",
+      "title": "Laparoscopic versus open feeding jejunostomy in patients with upper gastrointestinal conditions: a systematic review, meta-analysis with meta-regression and GRADE assessment.",
+      "category": "Gastroenterology",
+      "source": "Langenbeck's archives of surgery",
+      "summary": "Postoperative nutritional support via a feeding jejunostomy (FJ) is vital for patients undergoing upper gastrointestinal surgery. This study evaluates the comparative safety and efficacy of laparoscopic feeding jejunostomy (LFJ) versus open feeding jejunostomy (OFJ). Systematic review and meta-analysis of RCTs and comparative cohort studies comparing LFJ and OFJ, identified from major databases up to May 5, 2026.…",
+      "fullDetails": "Postoperative nutritional support via a feeding jejunostomy (FJ) is vital for patients undergoing upper gastrointestinal surgery. This study evaluates the comparative safety and efficacy of laparoscopic feeding jejunostomy (LFJ) versus open feeding jejunostomy (OFJ). Systematic review and meta-analysis of RCTs and comparative cohort studies comparing LFJ and OFJ, identified from major databases up to May 5, 2026. operative time and early mortality. hospital stay, minor/major complications, time to enteral feeding, and day 1 pain scores. Random-effects models estimated RRs, MDs, or SMDs. Robustness was examined with leave-one-out sensitivity analyses; Galbraith plots were used to explore between-study heterogeneity rather than to test robustness. Meta-regression analyzed age and BMI as covariates. The certainty of evidence was appraised using the GRADE framework. Fifteen studies (n = 2,300; 1,290 LFJ, 1,010 OFJ) were included. LFJ significantly reduced minor postoperative complications (RR = 0.47, 95% CI: 0.32-0.67; I² = 0%), shortened hospital stay (MD = -1.09 days, 95% CI: -1.42 to -0.75; I² = 60.8%), accelerated enteral feeding (MD = -0.24 days, 95% CI: -0.34 to -0.13; I² = 0%), and lowered day 1 pain scores (SMD = -0.56, 95% CI: -0.87 to -0.24; I² = 0%). No significant differences were found in early mortality or major complications. Operative time showed high heterogeneity (I² = 98%), rendering evidence inconclusive. Sensitivity analyses indicated that some pooled estimates were sensitive to the exclusion of individual studies. In this predominantly non-randomized evidence base, LFJ was associated with fewer minor complications, shorter hospital stay, and earlier enteral feeding, with no clear difference in early mortality or major complications. Because most data came from retrospective cohorts subject to confounding by indication, and the certainty of evidence ranged from very low to moderate across outcomes, these associations should be interpreted with caution and regarded as supportive rather than confirmatory. Nevertheless, further high-quality randomized controlled trials are warranted to strengthen the evidence base and better define the optimal surgical approach across different patient populations.",
+      "practicalTakeaways": [],
+      "date": "2026 12 06",
+      "status": "Clinical trial",
+      "references": "Langenbeck's archives of surgery · 2026 12 06 · PMID: 43145150 · DOI: 10.1007/s00423-026-04217-w",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145150/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-07T15:17:18.060Z"
+    },
+    {
+      "id": "pmid-43145219",
+      "pmid": "43145219",
+      "doi": "10.1007/s00423-026-04236-7",
+      "title": "Surgical intervention contribute to survival for patients with para-aortic lymph node metastasis from colorectal cancer, a meta-analysis and systematic review.",
+      "category": "Gastroenterology",
+      "source": "Langenbeck's archives of surgery",
+      "summary": "Para-aortic lymph node metastasis (PALNM) in colorectal cancer (CRC) is a rare but prognostically significant condition, occurring in approximately 1-2% of patients. Current guidelines classify PALNM as stage IV disease but provide no clear consensus on optimal management. Treatment strategies vary widely, and the role of para-aortic lymph node dissection (PALND) remains controversial due to limited evidence from…",
+      "fullDetails": "Para-aortic lymph node metastasis (PALNM) in colorectal cancer (CRC) is a rare but prognostically significant condition, occurring in approximately 1-2% of patients. Current guidelines classify PALNM as stage IV disease but provide no clear consensus on optimal management. Treatment strategies vary widely, and the role of para-aortic lymph node dissection (PALND) remains controversial due to limited evidence from small, retrospective studies and the absence of randomized controlled trials. This study aimed to perform a comprehensive meta-analysis of survival outcomes in CRC patients with PALNM undergoing PALND compared with non-surgical management. A systematic literature search of PubMed, Embase, and Cochrane Library was conducted up to 23 March 2026. Eight retrospective cohort studies comprising 929 patients met the inclusion criteria. Individual patient data for overall survival (OS) were reconstructed from published Kaplan-Meier curves using validated methodology. Hazard ratios (HRs) with 95% confidence intervals (CIs) were pooled using random-effects models. Sensitivity, subgroup, and time-to-event analyses were performed, and risk of bias was assessed using the ROBINS-I V2 tool. Pooled analysis demonstrated that PALND was associated with significantly improved OS compared with non-surgical management (HR = 0.49, 95% CI: 0.39-0.63, P < 0.001), representing a 51% reduction in mortality risk. Median OS was 36.8 months in the surgery group versus 12.9 months in the non-surgery group. The 3-year and 5-year OS rates were 50.5% and 38.8% in the surgery group, compared with 27.5% and 11.0% in the non-surgery group, respectively. Restricted mean survival time analysis demonstrated a 12.1-month gain (95% CI: 8.7-15.6, P < 0.001) at 60 months. Sensitivity analyses confirmed the robustness of findings, with HRs ranging from 0.33 to 0.52 across multiple scenarios. Subgroup analyses revealed more pronounced benefit in metachronous metastases (HR = 0.34, 95% CI: 0.22-0.51) versus synchronous disease (HR = 0.63, 95% CI: 0.45-0.88). Moderate heterogeneity (I² = 43.1%) was observed overall but reduced to near-zero levels across all subgroup analyses. This IPD-based meta-analysis provides the most comprehensive evidence to date that PALND is associated with a significant survival benefit in selected CRC patients with PALNM. Despite the inherent limitations of retrospective data, these findings support consideration of surgical resection as a viable treatment option in appropriately selected patients.",
+      "practicalTakeaways": [],
+      "date": "2026 12 06",
+      "status": "Guideline candidate",
+      "references": "Langenbeck's archives of surgery · 2026 12 06 · PMID: 43145219 · DOI: 10.1007/s00423-026-04236-7",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145219/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-07T15:17:18.061Z"
     }
   ]
 }
