@@ -14091,8 +14091,9 @@
       "status": "Evidence review",
       "references": "Frontiers in immunology · 2026 12 04 · PMID: 43135271 · DOI: 10.3389/fimmu.2026.1941587",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43135271/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-05T13:18:20.355Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-05T13:18:20.355Z",
+      "reviewedAt": "2026-12-07T15:19:28.751Z"
     },
     {
       "id": "pmid-43140526",
@@ -14108,8 +14109,9 @@
       "status": "Evidence review",
       "references": "Frontiers in medicine · 2026 12 05 · PMID: 43140526 · DOI: 10.3389/fmed.2026.1964694",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43140526/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-06T13:28:01.960Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-06T13:28:01.960Z",
+      "reviewedAt": "2026-12-07T15:19:28.751Z"
     },
     {
       "id": "pmid-43145150",
@@ -14125,8 +14127,9 @@
       "status": "Clinical trial",
       "references": "Langenbeck's archives of surgery · 2026 12 06 · PMID: 43145150 · DOI: 10.1007/s00423-026-04217-w",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145150/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-07T15:17:18.060Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-07T15:17:18.060Z",
+      "reviewedAt": "2026-12-07T15:19:28.751Z"
     },
     {
       "id": "pmid-43145219",
@@ -14142,8 +14145,9 @@
       "status": "Guideline candidate",
       "references": "Langenbeck's archives of surgery · 2026 12 06 · PMID: 43145219 · DOI: 10.1007/s00423-026-04236-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145219/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-07T15:17:18.061Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-07T15:17:18.061Z",
+      "reviewedAt": "2026-12-07T15:19:28.751Z"
     }
   ]
 }
