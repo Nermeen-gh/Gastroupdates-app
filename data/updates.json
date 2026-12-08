@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-08",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14148,6 +14148,74 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-07T15:17:18.061Z",
       "reviewedAt": "2026-12-07T15:19:28.751Z"
+    },
+    {
+      "id": "pmid-43145004",
+      "pmid": "43145004",
+      "doi": "10.1111/ctr.70786",
+      "title": "A Systematic Review of Hepatitis E Virus Infections in Solid Organ Transplant Recipients.",
+      "category": "Hepatology",
+      "source": "Clinical transplantation",
+      "summary": "We describe the epidemiology and outcomes of hepatitis E virus (HEV) infection after solid organ transplantation (SOT). PubMed and Ovid/MEDLINE were reviewed through May 2026 using key words \"acute or chronic hepatitis E\" and \"solid organ transplant.\" Overall, 42 observational studies and 78 case reports/series were included. HEV prevalence ranged from 0.2% to 55.6%. Chronic HEV was documented in 86/153 (56.2%) cr…",
+      "fullDetails": "We describe the epidemiology and outcomes of hepatitis E virus (HEV) infection after solid organ transplantation (SOT). PubMed and Ovid/MEDLINE were reviewed through May 2026 using key words \"acute or chronic hepatitis E\" and \"solid organ transplant.\" Overall, 42 observational studies and 78 case reports/series were included. HEV prevalence ranged from 0.2% to 55.6%. Chronic HEV was documented in 86/153 (56.2%) cross-sectional and 414/474 (87.3%) cohort study patients. Among 272 cases (124 Kidney, 84 Liver, 25 Heart, 28 Lung, 11 other SOT), the majority were male (186/256; 72.7%); median age was 50 (range, 20-79) years. Most were asymptomatic (92/142, 64.8%) with mild elevations of ALT [median, 125 (9-2053 IU/ml)] and AST [median, 99 IU/ml (10-1178)]. Diagnosis of HEV was delayed by a median of 7 (range 0.5-60) months. Among 96 patients with liver biopsies, 15 (15.6%) subsequently progressed to liver fibrosis. HEV RNA was detected in the majority (262/272, 96.3%), with genotype 3 as the most common (195/212, 91%). Chronic HEV occurred in 173/272 (63.6%) patients. Antiviral therapy was given to 127/272 (46.7%) recipients, mostly ribavirin (117/127, 92.1%). The majority were alive at follow-up (205/232, 88.4%), with two-thirds (133/205, 64.9%) having viral eradication. HEV after SOT is often asymptomatic with mild transaminasemia. Because of the risk of chronic infection with liver fibrosis, HEV infection should be suspected in patients with unexplained persistent transaminasemia. Since HEV serologies may be falsely negative, HEV RNA is suggested for diagnosis. Ribavirin is the most common drug for HEV treatment.",
+      "practicalTakeaways": [],
+      "date": "2026 12 07",
+      "status": "Evidence review",
+      "references": "Clinical transplantation · 2026 12 07 · PMID: 43145004 · DOI: 10.1111/ctr.70786",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145004/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-08T15:28:45.326Z"
+    },
+    {
+      "id": "pmid-43144355",
+      "pmid": "43144355",
+      "doi": "10.2147/DDDT.S634281",
+      "title": "Cipepofol versus Remimazolam Combined with Low-Dose Sufentanil for Painless Gastroscopy: A Prospective, Single-Center, Single-Blind Randomized Noninferiority Trial.",
+      "category": "Gastroenterology",
+      "source": "Drug design, development and therapy",
+      "summary": "Cipepofol and remimazolam are both used for sedation during painless gastroscopy, but they have rarely been compared directly at predefined doses combined with low-dose sufentanil. To test whether cipepofol 0.4 mg/kg combined with sufentanil 0.1 μg/kg is noninferior to remimazolam 0.3 mg/kg combined with sufentanil 0.1 μg/kg for overall sedation success in adults undergoing painless gastroscopy. In this prospectiv…",
+      "fullDetails": "Cipepofol and remimazolam are both used for sedation during painless gastroscopy, but they have rarely been compared directly at predefined doses combined with low-dose sufentanil. To test whether cipepofol 0.4 mg/kg combined with sufentanil 0.1 μg/kg is noninferior to remimazolam 0.3 mg/kg combined with sufentanil 0.1 μg/kg for overall sedation success in adults undergoing painless gastroscopy. In this prospective, single-center, single-blind randomized noninferiority trial, 194 adults undergoing painless gastroscopy were randomized 1:1 to cipepofol or remimazolam, each combined with sufentanil 0.1 μg/kg. The primary endpoint was overall sedation success, analyzed in the full analysis set. The prespecified noninferiority margin was -8% points for the risk difference (cipepofol minus remimazolam), assessed with a one-sided α of 0.025 by comparing the lower limit of the two-sided 95% confidence interval (CI) with the margin. Overall sedation success was 97/97 (100%) with cipepofol and 96/97 (99.0%) with remimazolam; the risk difference was 1.03% points (95% CI, -2.82 to 5.63), and the lower limit exceeded -8% points, so noninferiority was met. First-dose sedation success was 92.78% vs 64.95%. Induction (1.08 ± 0.52 vs 1.54 ± 1.18 min), time to full wakefulness (9.54 ± 2.68 vs 12.92 ± 5.41 min) and postanesthesia care unit (PACU) discharge time (10.55 ± 2.93 vs 14.69 ± 5.64 min) were shorter with cipepofol, and body movement, choking and hiccups were less frequent. Apnea, respiratory depression, hypoxemia, hypotension and bradycardia did not differ significantly. Secondary comparisons were exploratory. Cipepofol combined with low-dose sufentanil met the prespecified noninferiority criterion for overall sedation success and showed a higher first-dose success rate and faster recovery in this setting. These exploratory secondary findings do not establish overall superiority, long-term benefit, or an optimal dose.",
+      "practicalTakeaways": [],
+      "date": "2026 12 07",
+      "status": "Clinical trial",
+      "references": "Drug design, development and therapy · 2026 12 07 · PMID: 43144355 · DOI: 10.2147/DDDT.S634281",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144355/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-08T15:28:45.327Z"
+    },
+    {
+      "id": "pmid-43151050",
+      "pmid": "43151050",
+      "doi": "10.3389/fgstr.2026.1975737",
+      "title": "Association between renal resistive index and hepatorenal syndrome in cirrhosis: a systematic review and meta-analysis.",
+      "category": "Hepatology",
+      "source": "Frontiers in gastroenterology (Lausanne, Switzerland)",
+      "summary": "Hepatorenal syndrome (HRS) is a serious complication of advanced cirrhosis. Current diagnosis relies on serum creatinine elevation or reduced urine output after excluding competing etiologies, including hypovolemia; the 2024 ADQI/ICA consensus no longer requires a mandatory 48-hour albumin challenge, but creatinine rises late after significant renal vasoconstriction develops. Renal resistive index (RRI), calculate…",
+      "fullDetails": "Hepatorenal syndrome (HRS) is a serious complication of advanced cirrhosis. Current diagnosis relies on serum creatinine elevation or reduced urine output after excluding competing etiologies, including hypovolemia; the 2024 ADQI/ICA consensus no longer requires a mandatory 48-hour albumin challenge, but creatinine rises late after significant renal vasoconstriction develops. Renal resistive index (RRI), calculated as (peak systolic velocity - end-diastolic velocity)/peak systolic velocity on duplex Doppler ultrasound, reflects intrarenal vascular resistance and may detect early hemodynamic changes preceding overt dysfunction. A systematic search was conducted in PubMed/MEDLINE, EMBASE, Cochrane Central, ClinicalTrials.gov, and Google Scholar (Database inception-November 2025) for observational studies enrolling adults with cirrhosis in which RRI was measured by Doppler ultrasound and HRS outcomes were reported for elevated versus normal RRI groups. Studies were classified by design and by whether HRS was incident (RRI measured before HRS developed) or prevalent (RRI measured at or after HRS diagnosis). Risk of bias was assessed with the Newcastle-Ottawa Scale. Random-effects models were used to pool odds ratios (ORs) with 95% confidence intervals (CIs). Heterogeneity was quantified using the I² statistic. Five observational studies (two prospective cohorts and three cross-sectional studies) comprising 556 cirrhotic patients were included; only one assessed exclusively incident HRS. Among patients with elevated RRI, 122/215 (56.7%) had or developed HRS compared to 28/341 (8.2%) with normal RRI. Elevated RRI was associated with significantly higher odds of HRS (log OR 3.59; 95% CI 2.32-4.87; corresponding to OR ≈ 30.0; z = 5.52; p < 0.001). Moderate heterogeneity was observed (I² = 60.4%), likely attributable to varying RRI thresholds (0.70-0.77), study designs and HRS definitions across studies. Trim-and-fill analysis suggested possible small-study effects, attenuating the pooled estimate (log OR 2.44; 95% CI 0.97-3.91). No study was a statistical outlier on the Galbraith plot. Elevated RRI is associated with a higher frequency of HRS and renal dysfunction in cirrhosis. However, certainty is limited by heterogeneous study designs, variable RRI thresholds and HRS definitions, and the inclusion of prevalent HRS cases. Current evidence is insufficient to establish RRI as an independent predictor of incident HRS or to support RRI-guided treatment; prospective multicenter studies with standardized protocols are warranted. https://www.crd.york.ac.uk/PROSPERO/, identifier CRD420261417239.",
+      "practicalTakeaways": [],
+      "date": "2026 12 08",
+      "status": "Guideline candidate",
+      "references": "Frontiers in gastroenterology (Lausanne, Switzerland) · 2026 12 08 · PMID: 43151050 · DOI: 10.3389/fgstr.2026.1975737",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151050/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-08T15:28:45.327Z"
+    },
+    {
+      "id": "pmid-43145168",
+      "pmid": "43145168",
+      "doi": "10.1007/s00423-026-04286-x",
+      "title": "The impact of enhanced recovery after surgery on postoperative recovery in patients with distal gastric cancer combined with diabetes.",
+      "category": "Gastroenterology",
+      "source": "Langenbeck's archives of surgery",
+      "summary": "To explore the effects of enhanced recovery after surgery (ERAS) on postoperative gastrointestinal function recovery, inflammatory response, and blood sugar-related indicators in patients with diabetes combined with distal gastric cancer. This study used a prospective, non-blinded, randomized controlled clinical intervention approach. We selected 80 patients with diabetes combined with distal gastric cancer who un…",
+      "fullDetails": "To explore the effects of enhanced recovery after surgery (ERAS) on postoperative gastrointestinal function recovery, inflammatory response, and blood sugar-related indicators in patients with diabetes combined with distal gastric cancer. This study used a prospective, non-blinded, randomized controlled clinical intervention approach. We selected 80 patients with diabetes combined with distal gastric cancer who underwent distal gastrectomy in our hospital's gastrointestinal surgery department from January 2022 to December 2024. They were randomly divided into a control group and an ERAS group in a 1:1 ratio, with 40 cases in each group. The control group received routine perioperative care, while the ERAS group received ERAS perioperative care. We compared postoperative time to first flatus, time to first bowel movement, length of hospital stay, occurrence of complications, fasting blood glucose, fasting insulin, homeostasis model assessment of insulin resistance (HOMA-IR), and inflammatory markers between the two groups. Quantitative data were analyzed using t-tests, and categorical data were analyzed using χ² tests or Fisher's exact test. The ERAS group had shorter postoperative time to first flatus, first defecation, and hospital stay compared to the control group, and these differences were statistically significant (t = 3.892, 3.046, 2.273, P < 0.001, P = 0.003, P = 0.026). On postoperative day 1, the ERAS group had lower fasting blood glucose and fasting insulin than the control group (t = 4.081, 5.855, both P < 0.001), and their HOMA-IR was lower than the control group but the difference was not statistically significant (t = 1.709, P = 0.091). On postoperative day 3, there were no significant differences between the two groups in fasting blood glucose, fasting insulin, or HOMA-IR (P > 0.05). On postoperative day 5, the ERAS group had lower levels of C-reactive protein, interleukin-6, serum amyloid A, and tumor necrosis factor-α compared to the control group (t = 9.536, 12.047, 10.049, 6.369, all P < 0.01). There was no significant difference in the incidence of complications between the two groups (χ2 = 1.090, P = 1.000). ERAS perioperative management can help patients with diabetes and distal gastric cancer recover gastrointestinal function after surgery, reduce postoperative inflammation, and improve early postoperative blood glucose and insulin levels. No statistically significant difference in postoperative complications was observed between the two groups.",
+      "practicalTakeaways": [],
+      "date": "2026 12 07",
+      "status": "Clinical trial",
+      "references": "Langenbeck's archives of surgery · 2026 12 07 · PMID: 43145168 · DOI: 10.1007/s00423-026-04286-x",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145168/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-08T15:28:45.327Z"
     }
   ]
 }
