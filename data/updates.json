@@ -14163,8 +14163,9 @@
       "status": "Evidence review",
       "references": "Clinical transplantation · 2026 12 07 · PMID: 43145004 · DOI: 10.1111/ctr.70786",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145004/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-08T15:28:45.326Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-08T15:28:45.326Z",
+      "reviewedAt": "2026-12-08T15:45:33.776Z"
     },
     {
       "id": "pmid-43144355",
@@ -14180,8 +14181,9 @@
       "status": "Clinical trial",
       "references": "Drug design, development and therapy · 2026 12 07 · PMID: 43144355 · DOI: 10.2147/DDDT.S634281",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43144355/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-08T15:28:45.327Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-08T15:28:45.327Z",
+      "reviewedAt": "2026-12-08T15:45:33.776Z"
     },
     {
       "id": "pmid-43151050",
@@ -14197,8 +14199,9 @@
       "status": "Guideline candidate",
       "references": "Frontiers in gastroenterology (Lausanne, Switzerland) · 2026 12 08 · PMID: 43151050 · DOI: 10.3389/fgstr.2026.1975737",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43151050/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-08T15:28:45.327Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-08T15:28:45.327Z",
+      "reviewedAt": "2026-12-08T15:45:33.776Z"
     },
     {
       "id": "pmid-43145168",
@@ -14214,8 +14217,9 @@
       "status": "Clinical trial",
       "references": "Langenbeck's archives of surgery · 2026 12 07 · PMID: 43145168 · DOI: 10.1007/s00423-026-04286-x",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43145168/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-08T15:28:45.327Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-08T15:28:45.327Z",
+      "reviewedAt": "2026-12-08T15:45:33.776Z"
     }
   ]
 }
