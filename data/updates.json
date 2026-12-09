@@ -14235,8 +14235,9 @@
       "status": "Evidence review",
       "references": "European journal of pediatrics · 2026 12 08 · PMID: 43153018 · DOI: 10.1007/s00431-026-07687-8",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43153018/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.064Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.064Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43152927",
@@ -14252,8 +14253,9 @@
       "status": "Evidence review",
       "references": "Journal of gastrointestinal cancer · 2026 12 08 · PMID: 43152927 · DOI: 10.1007/s12029-026-01652-2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152927/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.064Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.064Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43152909",
@@ -14269,8 +14271,9 @@
       "status": "Clinical trial",
       "references": "Journal of gastrointestinal cancer · 2026 12 08 · PMID: 43152909 · DOI: 10.1007/s12029-026-01636-2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152909/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.064Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.064Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43152881",
@@ -14286,8 +14289,9 @@
       "status": "New publication",
       "references": "Archives of microbiology · 2026 12 08 · PMID: 43152881 · DOI: 10.1007/s00203-026-05363-x",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152881/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43149898",
@@ -14303,8 +14307,9 @@
       "status": "Evidence review",
       "references": "Journal of robotic surgery · 2026 12 08 · PMID: 43149898 · DOI: 10.1007/s11701-026-04314-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149898/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43149577",
@@ -14320,8 +14325,9 @@
       "status": "Clinical trial",
       "references": "Nature communications · 2026 12 08 · PMID: 43149577 · DOI: 10.1038/s41467-026-79575-6",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43149577/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43150491",
@@ -14337,8 +14343,9 @@
       "status": "Evidence review",
       "references": "Medicine · 2026 12 08 · PMID: 43150491 · DOI: 10.1097/MD.0000000000051775",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43150491/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43150484",
@@ -14354,8 +14361,9 @@
       "status": "Evidence review",
       "references": "Medicine · 2026 12 08 · PMID: 43150484 · DOI: 10.1097/MD.0000000000051743",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43150484/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43156545",
@@ -14371,8 +14379,9 @@
       "status": "Guideline candidate",
       "references": "Frontiers in immunology · 2026 12 09 · PMID: 43156545 · DOI: 10.3389/fimmu.2026.2025314",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43156545/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.065Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.065Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43155541",
@@ -14388,8 +14397,9 @@
       "status": "Guideline candidate",
       "references": "BMC gastroenterology · 2026 12 09 · PMID: 43155541 · DOI: 10.1186/s12876-026-05366-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43155541/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.066Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.066Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43155527",
@@ -14405,8 +14415,9 @@
       "status": "Guideline candidate",
       "references": "BMC gastroenterology · 2026 12 09 · PMID: 43155527 · DOI: 10.1186/s12876-026-05283-6",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43155527/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.066Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.066Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43158217",
@@ -14422,8 +14433,9 @@
       "status": "Guideline candidate",
       "references": "South African journal of surgery. Suid-Afrikaanse tydskrif vir chirurgie · 2026 12 09 · PMID: 43158217 · DOI: 10.36303/SAJS.03560",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158217/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.066Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.066Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
     {
       "id": "pmid-43152507",
@@ -14439,8 +14451,9 @@
       "status": "Evidence review",
       "references": "Transboundary and emerging diseases · 2026 12 08 · PMID: 43152507 · DOI: 10.1155/tbed/2656683",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152507/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-09T17:54:16.066Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-09T17:54:16.066Z",
+      "reviewedAt": "2026-12-09T18:12:30.935Z"
     }
   ]
 }
