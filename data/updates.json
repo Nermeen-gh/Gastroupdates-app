@@ -14469,8 +14469,9 @@
       "status": "Guideline candidate",
       "references": "The lancet. Gastroenterology & hepatology · 2026 12 09 · PMID: 43160228 · DOI: 10.1016/S2468-1253(26)00241-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43160228/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.278Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.278Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43159702",
@@ -14486,8 +14487,9 @@
       "status": "Clinical trial",
       "references": "JMIR research protocols · 2026 12 09 · PMID: 43159702 · DOI: 10.2196/107681",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43159702/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.279Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.279Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43158726",
@@ -14503,8 +14505,9 @@
       "status": "Clinical trial",
       "references": "European journal of nuclear medicine and molecular imaging · 2026 12 09 · PMID: 43158726 · DOI: 10.1007/s00259-026-08225-2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43158726/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.279Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.279Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43164664",
@@ -14520,8 +14523,9 @@
       "status": "Guideline candidate",
       "references": "Clinical laboratory · 2026 12 10 · PMID: 43164664 · DOI: 10.7754/Clin.Lab.2025.251220",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43164664/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.281Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.281Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43162282",
@@ -14537,8 +14541,9 @@
       "status": "Guideline candidate",
       "references": "Pediatric transplantation · 2026 12 10 · PMID: 43162282 · DOI: 10.1111/petr.70573",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43162282/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.281Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.281Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43160940",
@@ -14554,8 +14559,9 @@
       "status": "Guideline candidate",
       "references": "Atencion primaria · 2026 12 09 · PMID: 43160940 · DOI: 10.1016/j.aprim.2026.103625",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43160940/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.282Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.282Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43161906",
@@ -14571,8 +14577,9 @@
       "status": "Guideline candidate",
       "references": "Journal of orthopaedic surgery and research · 2026 12 10 · PMID: 43161906 · DOI: 10.1186/s13018-026-07252-x",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43161906/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.282Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.282Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43161707",
@@ -14588,8 +14595,9 @@
       "status": "Clinical trial",
       "references": "BMC gastroenterology · 2026 12 10 · PMID: 43161707 · DOI: 10.1186/s12876-026-05378-0",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43161707/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.282Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.282Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
     {
       "id": "pmid-43161733",
@@ -14605,8 +14613,9 @@
       "status": "Guideline candidate",
       "references": "BMC gastroenterology · 2026 12 10 · PMID: 43161733 · DOI: 10.1186/s12876-026-05371-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43161733/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-10T19:39:35.283Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-10T19:39:35.283Z",
+      "reviewedAt": "2026-12-10T19:40:51.697Z"
     }
   ]
 }
