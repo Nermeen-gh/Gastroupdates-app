@@ -11,7 +11,12 @@ const QUERY = [
   "OR inflammatory bowel diseases[MeSH Terms]",
   "OR gastroenterology[Title]",
   "OR hepatology[Title]",
-  "OR endoscopy[Title]",
+  "OR colonoscopy[Title]",
+  "OR gastroscopy[Title]",
+  "OR ERCP[Title]",
+  "OR endoscopic ultrasound[Title]",
+  "OR capsule endoscopy[Title]",
+  "OR endoscopic submucosal dissection[Title]",
   "OR cirrhosis[Title]",
   "OR liver[Title]",
   "OR inflammatory bowel[Title]",
@@ -23,7 +28,25 @@ const QUERY = [
   "OR meta-analysis[Publication Type] OR systematic review[Publication Type]",
   "OR randomized controlled trial[Publication Type] OR clinical trial, phase iii[Publication Type])",
   "AND hasabstract[text]",
+  "NOT (stroke[Title] OR poststroke[Title] OR spinal[Title] OR spine[Title] OR lumbar[Title]",
+  "OR atopic[Title] OR eczema[Title] OR peritoneal dialysis[Title]",
+  "OR livestock[Title] OR cattle[Title] OR ruminants[Title] OR dogs[Title] OR veterinary[Title])",
 ].join(" ");
+
+// Second check on each title after PubMed returns it.
+// GI_TITLE: words that mark a gastroenterology or hepatology paper.
+// ALWAYS_OFF: populations outside GI, dropped even when a GI word appears.
+// OFF_UNLESS_GI: dropped only when the title has no GI word.
+const GI_TITLE = /\b(gastr\w*|stomach|esophag\w*|oesophag\w*|duoden\w*|jejun\w*|ile(um|al|o\w*)|intestin\w*|bowel|enter(al|ic|itis|ocolitis|o\w*)|colon\w*|colorectal|sigmoid\w*|rect(al|um|o\w*)|anal|anus|perianal|haemorrhoid\w*|hemorrhoid\w*|crohn\w*|colitis|ibd|ibs|coeliac|celiac|liver|\w*hepat\w*|cirrho\w*|biliar\w*|bile|cholang\w*|cholecyst\w*|gallbladder|gallstone\w*|pancrea\w*|steato\w*|masld|nafld|mash|nash|metald|hbv|hcv|helicobacter|pylori|endoscop\w*|colonoscop\w*|ercp|eus|polyp\w*|adenoma\w*|barrett\w*|reflux|gerd|dyspeps\w*|achalasia|diverticulitis|appendic\w*|appendectomy|ileus|hirschsprung|intussusception|ampull\w*|varice\w*|ascites|portal|popf|stoma\w*|fistula\w*|fissure\w*|norovirus|clostridi\w*|microbio\w*|gut|digestive|abdominal|peritonitis|gi|f(a)?ecal|defecation|mesorectal|lynch|meckel\w*|hilar|anterior resection|proton pump|cholestasis)\b/i;
+const ALWAYS_OFF = /\b(stroke|post-?stroke|spinal|spine|lumbar|atopic|eczema|peritoneal dialysis|dialysis|livestock|cattle|ruminants?|dogs?|cats?|canine|feline|snakes?|poultry|horses?|equine|swine|pigs?)\b/i;
+const OFF_UNLESS_GI = /\b(dysphagia|swallowing|deglutition|cystic fibrosis|bladder|calyceal|urinary|renal|kidney|lung|pulmonary|respiratory|parkinson\w*|cranio\w*|pelvic floor|incontinence|dermatitis|psoriasis|autism|autistic|porphyria|preterm|neonat\w*|obstetric|breastfeeding)\b/i;
+
+export function topicCheck(title = "") {
+  if (ALWAYS_OFF.test(title)) return "drop";
+  if (GI_TITLE.test(title)) return "keep";
+  if (OFF_UNLESS_GI.test(title)) return "drop";
+  return "check";
+}
 
 const entityMap = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", "#39": "'" };
 
@@ -81,6 +104,7 @@ function xmlArticles(xml) {
       pmid,
       doi,
       title,
+      topic: topicCheck(title),
       category: classify(`${title} ${abstract}`),
       source: journal || "PubMed",
       summary: abstract.length > 420 ? `${abstract.slice(0, 417).trim()}…` : abstract,
@@ -95,7 +119,7 @@ function xmlArticles(xml) {
       reviewStatus: "pending",
       discoveredAt: new Date().toISOString(),
     };
-  }).filter((item) => item.pmid && item.title && item.summary);
+  }).filter((item) => item.pmid && item.title && item.summary && item.topic !== "drop");
 }
 
 async function ncbi(endpoint, params) {
