@@ -1113,7 +1113,7 @@
       "status": "Clinical trial",
       "references": "Nutrients · 2026 07 29 · PMID: 42514290 · DOI: 10.3390/nu18142221",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42514290/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-07-30T06:40:43.022Z",
       "reviewedAt": "2026-07-31T08:44:11.017Z"
     },
@@ -1203,7 +1203,7 @@
       "status": "Clinical trial",
       "references": "The clinical teacher · 2026 07 30 · PMID: 42528332 · DOI: 10.1111/tct.70486",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42528332/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-07-31T07:13:35.342Z",
       "reviewedAt": "2026-07-31T08:44:11.017Z"
     },
@@ -1437,7 +1437,7 @@
       "status": "Guideline candidate",
       "references": "The Journal of orthopaedic and sports physical therapy · 2026 08 01 · PMID: 42538791 · DOI: 10.2519/jospt.2025.13452",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42538791/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-02T06:44:45.190Z",
       "reviewedAt": "2026-08-02T06:47:01.433Z"
     },
@@ -2103,7 +2103,7 @@
       "status": "Evidence review",
       "references": "Veterinary medicine and science · 2026 08 12 · PMID: 42585216 · DOI: 10.1002/vms3.71167",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42585216/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-13T05:48:23.494Z",
       "reviewedAt": "2026-08-15T07:12:47.635Z"
     },
@@ -2157,7 +2157,7 @@
       "status": "Evidence review",
       "references": "Genes, chromosomes & cancer · 2026 08 12 · PMID: 42583819 · DOI: 10.1002/gcc.70162",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42583819/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-13T05:48:23.495Z",
       "reviewedAt": "2026-08-15T07:12:47.635Z"
     },
@@ -2823,7 +2823,7 @@
       "status": "New publication",
       "references": "Zhen ci yan jiu = Acupuncture research · 2026 08 20 · PMID: 42621717 · DOI: 10.13702/j.1000-0607.20250739",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42621717/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-21T04:53:22.253Z",
       "reviewedAt": "2026-08-23T05:38:15.939Z"
     },
@@ -2967,7 +2967,7 @@
       "status": "Clinical trial",
       "references": "The Cochrane database of systematic reviews · 2026 08 21 · PMID: 42626936 · DOI: 10.1002/14651858.CD015930.pub2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42626936/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-22T04:48:39.412Z",
       "reviewedAt": "2026-08-23T05:38:15.939Z"
     },
@@ -3471,7 +3471,7 @@
       "status": "Clinical trial",
       "references": "Journal of veterinary internal medicine · 2026 08 26 · PMID: 42647817 · DOI: 10.1093/jvimsj/aalag183",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42647817/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-27T15:14:23.296Z",
       "reviewedAt": "2026-08-30T16:00:25.540Z"
     },
@@ -3525,7 +3525,7 @@
       "status": "Clinical trial",
       "references": "The Cochrane database of systematic reviews · 2026 08 27 · PMID: 42658648 · DOI: 10.1002/14651858.CD009650.pub6",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42658648/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-28T16:37:46.963Z",
       "reviewedAt": "2026-08-30T16:00:25.540Z"
     },
@@ -3561,7 +3561,7 @@
       "status": "Evidence review",
       "references": "Frontiers in public health · 2026 08 27 · PMID: 42656751 · DOI: 10.3389/fpubh.2026.1893696",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42656751/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-28T16:37:46.965Z",
       "reviewedAt": "2026-08-30T16:00:25.540Z"
     },
@@ -3615,7 +3615,7 @@
       "status": "Clinical trial",
       "references": "JAMA network open · 2026 08 27 · PMID: 42658496 · DOI: 10.1001/jamanetworkopen.2026.30668",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42658496/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-08-28T16:37:46.966Z",
       "reviewedAt": "2026-08-30T16:00:25.540Z"
     },
@@ -3903,7 +3903,7 @@
       "status": "Clinical trial",
       "references": "Medicine · 2026 09 01 · PMID: 42675729 · DOI: 10.1097/MD.0000000000050466",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42675729/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-02T08:46:16.586Z",
       "reviewedAt": "2026-09-03T09:33:46.963Z"
     },
@@ -4137,7 +4137,7 @@
       "status": "Evidence review",
       "references": "Pediatric pulmonology · 2026 09 03 · PMID: 42689515 · DOI: 10.1002/ppul.71826",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42689515/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-04T08:50:33.429Z",
       "reviewedAt": "2026-09-06T08:53:11.626Z"
     },
@@ -4461,7 +4461,7 @@
       "status": "Clinical trial",
       "references": "European respiratory review : an official journal of the European Respiratory Society · 2026 09 09 · PMID: 42716548 · DOI: 10.1183/16000617.0098-2026",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42716548/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-10T08:56:41.898Z",
       "reviewedAt": "2026-09-22T04:06:27.809Z"
     },
@@ -5001,7 +5001,7 @@
       "status": "Clinical trial",
       "references": "Journal of robotic surgery · 2026 09 15 · PMID: 42742845 · DOI: 10.1007/s11701-026-03959-5",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42742845/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-16T09:17:25.784Z",
       "reviewedAt": "2026-09-22T04:06:27.809Z"
     },
@@ -5739,7 +5739,7 @@
       "status": "Evidence review",
       "references": "Medical sciences (Basel, Switzerland) · 2026 09 24 · PMID: 42783465 · DOI: 10.3390/medsci14050592",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42783465/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-25T09:36:03.726Z",
       "reviewedAt": "2026-11-04T12:08:23.912Z"
     },
@@ -6135,7 +6135,7 @@
       "status": "Evidence review",
       "references": "BMC geriatrics · 2026 09 29 · PMID: 42806298 · DOI: 10.1186/s12877-026-07724-z",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42806298/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-29T10:40:15.155Z",
       "reviewedAt": "2026-11-04T12:08:23.912Z"
     },
@@ -6279,7 +6279,7 @@
       "status": "Clinical trial",
       "references": "International journal of medical sciences · 2026 09 29 · PMID: 42807271 · DOI: 10.7150/ijms.132180",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42807271/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-09-30T10:28:52.438Z",
       "reviewedAt": "2026-11-04T12:08:23.912Z"
     },
@@ -7251,7 +7251,7 @@
       "status": "Guideline candidate",
       "references": "World journal of urology · 2026 10 12 · PMID: 42862368 · DOI: 10.1007/s00345-026-06846-8",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42862368/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-13T11:46:23.272Z",
       "reviewedAt": "2026-11-04T12:08:23.912Z"
     },
@@ -7287,7 +7287,7 @@
       "status": "Evidence review",
       "references": "European journal of dermatology : EJD · 2026 10 12 · PMID: 42862172 · DOI: 10.1684/ejd.2026.5130",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42862172/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-13T11:46:23.272Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -7395,7 +7395,7 @@
       "status": "Clinical trial",
       "references": "Cancer chemotherapy and pharmacology · 2026 10 14 · PMID: 42873277 · DOI: 10.1007/s00280-026-04959-w",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42873277/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-15T09:07:58.834Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -7683,7 +7683,7 @@
       "status": "Evidence review",
       "references": "Chemistry & biodiversity · 2026 10 15 · PMID: 42878273 · DOI: 10.1002/cbdv.71837",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42878273/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-16T09:00:58.013Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -7773,7 +7773,7 @@
       "status": "Clinical trial",
       "references": "Nutrients · 2026 10 16 · PMID: 42884739 · DOI: 10.3390/nu18193288",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42884739/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-17T08:32:39.364Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -8349,7 +8349,7 @@
       "status": "Guideline candidate",
       "references": "BMC veterinary research · 2026 10 21 · PMID: 42902368 · DOI: 10.1186/s12917-026-05738-8",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42902368/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-22T09:23:42.889Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -8439,7 +8439,7 @@
       "status": "Clinical trial",
       "references": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer · 2026 10 22 · PMID: 42905213 · DOI: 10.1007/s00520-026-11356-9",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42905213/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-23T09:19:53.428Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -9771,7 +9771,7 @@
       "status": "Guideline candidate",
       "references": "Frontiers in immunology · 2026 10 29 · PMID: 42952776 · DOI: 10.3389/fimmu.2026.1952671",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42952776/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-30T10:51:00.738Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -9807,7 +9807,7 @@
       "status": "Guideline candidate",
       "references": "World journal of emergency surgery : WJES · 2026 10 30 · PMID: 42958307 · DOI: 10.1186/s13017-026-00718-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42958307/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-10-30T10:51:00.739Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -10059,7 +10059,7 @@
       "status": "Evidence review",
       "references": "BMC pregnancy and childbirth · 2026 11 01 · PMID: 42968034 · DOI: 10.1186/s12884-026-09637-6",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42968034/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-02T12:22:02.092Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -10077,7 +10077,7 @@
       "status": "Clinical trial",
       "references": "Journal of nutritional science and vitaminology · 2026 11 02 · PMID: 42968245 · DOI: 10.3177/jnsv.72.406",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42968245/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-02T12:22:02.093Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -10203,7 +10203,7 @@
       "status": "Evidence review",
       "references": "Journal of neurology · 2026 11 03 · PMID: 42975677 · DOI: 10.1007/s00415-026-14072-w",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42975677/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-04T12:06:09.629Z",
       "reviewedAt": "2026-11-04T12:08:23.913Z"
     },
@@ -10509,7 +10509,7 @@
       "status": "Guideline candidate",
       "references": "BMC musculoskeletal disorders · 2026 11 05 · PMID: 42983333 · DOI: 10.1186/s12891-026-10328-8",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42983333/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-06T12:05:09.758Z",
       "reviewedAt": "2026-11-09T13:18:33.375Z"
     },
@@ -10599,7 +10599,7 @@
       "status": "Evidence review",
       "references": "Lung · 2026 11 06 · PMID: 42993210 · DOI: 10.1007/s00408-026-00958-z",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/42993210/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-07T11:02:36.056Z",
       "reviewedAt": "2026-11-09T13:18:33.375Z"
     },
@@ -11193,7 +11193,7 @@
       "status": "Clinical trial",
       "references": "Journal of physiology and biochemistry · 2026 11 12 · PMID: 43018676 · DOI: 10.1007/s13105-026-01253-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43018676/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-13T12:11:10.233Z",
       "reviewedAt": "2026-11-13T22:13:26.589Z"
     },
@@ -11319,7 +11319,7 @@
       "status": "Clinical trial",
       "references": "JMIR formative research · 2026 11 13 · PMID: 43025847 · DOI: 10.2196/79146",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43025847/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-14T11:26:59.649Z",
       "reviewedAt": "2026-11-15T11:57:50.582Z"
     },
@@ -11733,7 +11733,7 @@
       "status": "Clinical trial",
       "references": "World journal of urology · 2026 11 17 · PMID: 43043480 · DOI: 10.1007/s00345-026-06901-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43043480/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-18T13:01:05.248Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -11751,7 +11751,7 @@
       "status": "Clinical trial",
       "references": "Pediatric pulmonology · 2026 11 17 · PMID: 43042826 · DOI: 10.1002/ppul.71925",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43042826/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-18T13:01:05.249Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -11841,7 +11841,7 @@
       "status": "Clinical trial",
       "references": "Malawi medical journal : the journal of Medical Association of Malawi · 2026 11 18 · PMID: 43047371 · DOI: 10.4314/mmj.v38i3.3",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43047371/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-19T13:01:54.849Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -12381,7 +12381,7 @@
       "status": "Clinical trial",
       "references": "Renal failure · 2026 11 24 · PMID: 43074690 · DOI: 10.1080/0886022X.2026.2763887",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43074690/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-24T14:51:17.731Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -12435,7 +12435,7 @@
       "status": "Clinical trial",
       "references": "Journal of the Egyptian National Cancer Institute · 2026 11 23 · PMID: 43071334 · DOI: 10.1186/s43046-026-00425-z",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43071334/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-24T14:51:17.731Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -12651,7 +12651,7 @@
       "status": "Guideline candidate",
       "references": "Pediatric surgery international · 2026 11 24 · PMID: 43077095 · DOI: 10.1007/s00383-026-06705-y",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43077095/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-25T14:19:38.987Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -12885,7 +12885,7 @@
       "status": "Evidence review",
       "references": "Genes · 2026 11 26 · PMID: 43089457 · DOI: 10.3390/genes17111461",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43089457/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-26T13:52:33.719Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -13101,7 +13101,7 @@
       "status": "Clinical trial",
       "references": "BJS open · 2026 11 26 · PMID: 43097385 · DOI: 10.1093/bjsopen/zrag161",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43097385/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-27T13:50:12.922Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -13191,7 +13191,7 @@
       "status": "Clinical trial",
       "references": "Acta veterinaria Scandinavica · 2026 11 28 · PMID: 43104540 · DOI: 10.1186/s13028-026-00894-1",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43104540/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-28T12:58:05.338Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -13227,7 +13227,7 @@
       "status": "Clinical trial",
       "references": "European journal of pediatrics · 2026 11 27 · PMID: 43102633 · DOI: 10.1007/s00431-026-07672-1",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43102633/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-11-28T12:58:05.339Z",
       "reviewedAt": "2026-12-05T13:04:33.116Z"
     },
@@ -14451,7 +14451,7 @@
       "status": "Evidence review",
       "references": "Transboundary and emerging diseases · 2026 12 08 · PMID: 43152507 · DOI: 10.1155/tbed/2656683",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43152507/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-12-09T17:54:16.066Z",
       "reviewedAt": "2026-12-09T18:12:30.935Z"
     },
@@ -14559,7 +14559,7 @@
       "status": "Guideline candidate",
       "references": "Atencion primaria · 2026 12 09 · PMID: 43160940 · DOI: 10.1016/j.aprim.2026.103625",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43160940/",
-      "reviewStatus": "approved",
+      "reviewStatus": "rejected",
       "discoveredAt": "2026-12-10T19:39:35.282Z",
       "reviewedAt": "2026-12-10T19:40:51.697Z"
     },
