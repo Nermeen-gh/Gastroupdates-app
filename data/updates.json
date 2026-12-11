@@ -14632,8 +14632,9 @@
       "status": "Clinical trial",
       "references": "Nature communications · 2026 12 11 · PMID: 43167274 · DOI: 10.1038/s41467-026-79302-1",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167274/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-11T20:49:30.024Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-11T20:49:30.024Z",
+      "reviewedAt": "2026-12-11T21:08:13.336Z"
     }
   ]
 }
