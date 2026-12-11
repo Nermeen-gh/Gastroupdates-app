@@ -105,7 +105,7 @@ function xmlArticles(xml) {
       doi,
       title,
       topic: topicCheck(title),
-      category: topicCheck(title) === "check" ? "Check topic" : classify(`${title} ${abstract}`),
+      category: classify(`${title} ${abstract}`),
       source: journal || "PubMed",
       summary: abstract.length > 420 ? `${abstract.slice(0, 417).trim()}…` : abstract,
       fullDetails: abstract,

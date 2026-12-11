@@ -50,7 +50,7 @@ jobs:
             echo "" >> review-list.md
             echo "Click any article title below to read the original PubMed page before deciding." >> review-list.md
             echo "" >> review-list.md
-            jq -r '.items | to_entries[] | select(.value.reviewStatus == "pending") | "\(.key + 1). [\(.value.title)](\(.value.sourceUrl)) — **\(.value.category)**, \(.value.date)"' data/updates.json >> review-list.md
+            jq -r '.items | to_entries[] | select(.value.reviewStatus == "pending") | "\(.key + 1). [\(.value.title)](\(.value.sourceUrl)) — **\(.value.category)**\(if .value.topic == "check" then " ⚠️ **Check topic**" else "" end), \(.value.date)"' data/updates.json >> review-list.md
             echo "" >> review-list.md
             echo "## Reply templates" >> review-list.md
             echo "" >> review-list.md
