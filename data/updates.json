@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-11",
+  "lastChecked": "2026-12-12",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14635,6 +14635,60 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-11T20:49:30.024Z",
       "reviewedAt": "2026-12-11T21:08:13.336Z"
+    },
+    {
+      "id": "pmid-43167615",
+      "pmid": "43167615",
+      "doi": "10.1186/s12879-026-14509-7",
+      "title": "Associated factors of hepatitis B virus infection among pregnant women in Africa: an extension of a previous systematic review and meta-analysis on prevalence.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "BMC infectious diseases",
+      "summary": "Hepatitis B virus (HBV) infection is a significant public health concern among pregnant women in Africa. While previous reviews have focused on the prevalence of HBV, comprehensive evidence regarding the associated factors of HBV infection is limited. Therefore, this systematic review and meta-analysis aimed to identify the associated factors of HBV infection in pregnant women in Africa. We systematically searched…",
+      "fullDetails": "Hepatitis B virus (HBV) infection is a significant public health concern among pregnant women in Africa. While previous reviews have focused on the prevalence of HBV, comprehensive evidence regarding the associated factors of HBV infection is limited. Therefore, this systematic review and meta-analysis aimed to identify the associated factors of HBV infection in pregnant women in Africa. We systematically searched PubMed/MEDLINE, Scopus, Advanced Google Scholar, the Cochrane Library, and African Journal Online for observational studies published between July 18, 2013, and July 18, 2023. Studies reporting adjusted effect estimates for factors associated with HBV infection among pregnant women were included. We assessed methodological quality using the Newcastle-Ottawa Scale (NOS). We conducted separate random-effects meta-analyses using the DerSimonian-Laird method for each associated factor reported by at least two studies to estimate pooled adjusted odds ratios (AORs) with 95% confidence intervals (CIs). Associated factors examined across multiple studies that differed substantially in exposure categories or reference groups were synthesized narratively. Statistical heterogeneity was assessed using the I² statistic. Of the 19 included studies, 20 associated factors were eligible for the quantitative synthesis. Significant associations with HBV infection among pregnant women were a history of abortion (AOR = 3.08, 95% CI: 1.58-4.58), multiple sexual partners (AOR = 5.33, 95% CI: 2.50-8.17), blood transfusion (AOR = 2.64, 95% CI: 1.38-3.90), hospital admission (AOR = 3.28, 95% CI: 2.02-4.53), surgery (AOR = 2.48, 95% CI: 1.04-3.92), HIV infection (AOR = 9.22, 95% CI: 2.39-16.05), tattooing (AOR = 2.53, 95% CI: 1.26-3.80), female genital mutilation (AOR = 2.48, 95% CI: 2.02-2.94), dental procedures (AOR = 2.30, 95% CI: 1.16-3,44), family history of HBV infection (AOR = 3.37, 95% CI: 1.94-4.80), contact with jaundiced patients (AOR = 4.18, 95% CI: 2.09-6.27), tonsillectomy (AOR = 4.87, 95% CI: 3.36-6.37), and sharing sharp materials (AOR = 2.87, 95% CI: 2.47-3.27). This meta-analysis identified multiple behavioral, medical, and household-related associated factors of HBV infection. Strengthening routine antenatal HBV screening, targeted risk assessment, vaccination strategies, and linkage-to-care interventions may help improve early detection and reduce mother-to-child transmission of HBV. PROSPERO 2025 CRD420251240694.",
+      "practicalTakeaways": [],
+      "date": "2026 12 11",
+      "status": "Evidence review",
+      "references": "BMC infectious diseases · 2026 12 11 · PMID: 43167615 · DOI: 10.1186/s12879-026-14509-7",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167615/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-12T19:37:37.680Z"
+    },
+    {
+      "id": "pmid-43167670",
+      "pmid": "43167670",
+      "doi": "10.1186/s12880-026-02769-3",
+      "title": "Diagnostic performance of contrast-enhanced CT-based radiomics models for Ki-67 status prediction in gastrointestinal stromal tumors: a systematic review and meta-analysis.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "BMC medical imaging",
+      "summary": "Ki-67 is a key proliferation marker and prognostic indicator in gastrointestinal stromal tumors (GISTs), but its assessment requires invasive tissue sampling. Contrast-enhanced CT (CE CT)-based radiomics offers a non-invasive alternative. We systematically evaluated the diagnostic performance of CE CT-based radiomics models for predicting Ki-67 status in GISTs. Following PRISMA-DTA, we searched PubMed, Embase, Sco…",
+      "fullDetails": "Ki-67 is a key proliferation marker and prognostic indicator in gastrointestinal stromal tumors (GISTs), but its assessment requires invasive tissue sampling. Contrast-enhanced CT (CE CT)-based radiomics offers a non-invasive alternative. We systematically evaluated the diagnostic performance of CE CT-based radiomics models for predicting Ki-67 status in GISTs. Following PRISMA-DTA, we searched PubMed, Embase, Scopus, Web of Science, and CNKI to October 20, 2025. Eligible studies applied CT-based radiomics to predict Ki-67 status in GISTs and reported diagnostic accuracy metrics. Risk of bias and radiomics methodology were assessed with QUADAS-2 and METRICS. A bivariate random-effects model was used to pool sensitivity, specificity, and prespecified subgroup analyses examined key methodological moderators, including Ki-67 cut-off (5-6% vs. 8-10%). Eleven retrospective studies, enrolling 2,868 patients (11 validation cohorts), met the inclusion criteria. Four studies reported external validation. Pooled sensitivity and specificity for distinguishing high from low Ki-67 status were 0.67 and 0.82, with an AUC of 0.75. Deeks' test did not indicate significant publication bias (p = 0.63). Exploratory subgroup analyses suggested lower specificity among studies using PyRadiomics, whereas differences between Ki-67 cut-offs were small; however, these comparisons were based on few studies and should be interpreted cautiously. CE CT-based radiomics models demonstrated moderate diagnostic accuracy for preoperative prediction of Ki-67 status in GISTs and may serve as adjuncts to risk stratification. However, substantial heterogeneity in specificity, limited external validation, and the exclusively retrospective evidence base preclude routine clinical implementation and warrant confirmation in prospective multinational studies.",
+      "practicalTakeaways": [],
+      "date": "2026 12 11",
+      "status": "Evidence review",
+      "references": "BMC medical imaging · 2026 12 11 · PMID: 43167670 · DOI: 10.1186/s12880-026-02769-3",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167670/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-12T19:37:37.681Z"
+    },
+    {
+      "id": "pmid-43167879",
+      "pmid": "43167879",
+      "doi": "10.1186/s13071-026-07635-3",
+      "title": "The European distribution of Echinococcus multilocularis in animals: a systematic review and meta-analysis updating the state of the art.",
+      "topic": "check",
+      "category": "Gastroenterology",
+      "source": "Parasites & vectors",
+      "summary": "Echinococcus multilocularis (Em), causing human alveolar echinococcosis (AE), is ranked as the third most impacting food-borne zoonotic parasitic disease globally. Since the 1980s, the Em range expansion from central Europe and the increment of human AE cases have raised public health concerns. However, the status of Em occurrence in many marginal regions remains uncertain, as well as which intermediate hosts main…",
+      "fullDetails": "Echinococcus multilocularis (Em), causing human alveolar echinococcosis (AE), is ranked as the third most impacting food-borne zoonotic parasitic disease globally. Since the 1980s, the Em range expansion from central Europe and the increment of human AE cases have raised public health concerns. However, the status of Em occurrence in many marginal regions remains uncertain, as well as which intermediate hosts maintain Em life cycle across its European range. We followed the same approach used in the last Europe-wide systematic review and meta-analysis covering the 1968-2014 period. We aimed at summarising the data on Em true prevalence in wild and domestic hosts in 2015-2025. Our study revealed significant increments in pooled true prevalence in red foxes from eastern Austria, Denmark, southeast-central and southeast France, southwestern Germany, southwestern Hungary, northeastern Italy, northwestern and southeastern Poland, Slovenia, East Middle Sweden, and Switzerland. Conversely, Em pooled true prevalence significantly decreased in both red foxes and raccoon dogs from Latvia, in Arctic foxes from Svalbard Islands, Norway, in raccoon dogs from northeastern Germany, in red foxes from east-central and northeastern France, and northeastern Poland, and in water voles from northern Switzerland. Moreover, Em emerged for the first time in red foxes from Bosnia and Herzegovina, central Italy, and Serbia. Regarding other carnivores, Em true pooled prevalence was assessed for the first time in raccoon dogs from Denmark and Estonia, in golden jackals from Bosnia and Herzegovina, Croatia, southern Hungary, Serbia, and Slovenia, in grey wolves from southeast-central and southeastern France, central Italy, and Slovakia, in domestic dogs from northeastern France, northwestern Italy, southeastern Poland, and eastern Turkey, and in domestic cats from southeastern Poland, central-east and northeastern France. Moreover, we highlighted the Em identification in novel definitive (European wildcat, Eurasian lynx, and Eurasian badger) and intermediate hosts (Harting's and Persian voles, Macedonian mouse, and European brown hare). The updated evidence supports a heterogeneous picture rather than a uniform continental trend, with persistent transmission in historical endemic cores alongside new reports at several edges and records from additional species. The scale-dependent results underscore the need to prioritise spatially standardised surveillance of competent hosts.",
+      "practicalTakeaways": [],
+      "date": "2026 12 11",
+      "status": "Evidence review",
+      "references": "Parasites & vectors · 2026 12 11 · PMID: 43167879 · DOI: 10.1186/s13071-026-07635-3",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167879/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-12T19:37:37.682Z"
     }
   ]
 }
