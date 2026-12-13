@@ -14651,8 +14651,9 @@
       "status": "Evidence review",
       "references": "BMC infectious diseases · 2026 12 11 · PMID: 43167615 · DOI: 10.1186/s12879-026-14509-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167615/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-12T19:37:37.680Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-12T19:37:37.680Z",
+      "reviewedAt": "2026-12-13T19:13:38.884Z"
     },
     {
       "id": "pmid-43167670",
@@ -14669,8 +14670,9 @@
       "status": "Evidence review",
       "references": "BMC medical imaging · 2026 12 11 · PMID: 43167670 · DOI: 10.1186/s12880-026-02769-3",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43167670/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-12T19:37:37.681Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-12T19:37:37.681Z",
+      "reviewedAt": "2026-12-13T19:13:38.885Z"
     },
     {
       "id": "pmid-43167879",
@@ -14706,8 +14708,9 @@
       "status": "Guideline candidate",
       "references": "Liver international : official journal of the International Association for the Study of the Liver · 2026 12 12 · PMID: 43168350 · DOI: 10.1111/liv.71015",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168350/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-13T19:03:06.307Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-13T19:03:06.307Z",
+      "reviewedAt": "2026-12-13T19:13:38.885Z"
     },
     {
       "id": "pmid-43168598",
@@ -14724,8 +14727,9 @@
       "status": "Clinical trial",
       "references": "Clinical interventions in aging · 2026 12 12 · PMID: 43168598 · DOI: 10.2147/CIA.S640972",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168598/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-13T19:03:06.308Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-13T19:03:06.308Z",
+      "reviewedAt": "2026-12-13T19:13:38.885Z"
     },
     {
       "id": "pmid-43178233",
@@ -14742,8 +14746,9 @@
       "status": "Evidence review",
       "references": "Frontiers in nutrition · 2026 12 12 · PMID: 43178233 · DOI: 10.3389/fnut.2026.1959965",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178233/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-13T19:03:06.308Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-13T19:03:06.308Z",
+      "reviewedAt": "2026-12-13T19:13:38.885Z"
     },
     {
       "id": "pmid-43168294",
@@ -14760,8 +14765,9 @@
       "status": "Clinical trial",
       "references": "Journal of Korean Academy of Nursing · 2026 12 12 · PMID: 43168294 · DOI: 10.4040/jkan.26078",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168294/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-13T19:03:06.308Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-13T19:03:06.308Z",
+      "reviewedAt": "2026-12-13T19:13:38.885Z"
     }
   ]
 }
