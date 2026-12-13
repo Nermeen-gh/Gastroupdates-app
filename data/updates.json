@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-12",
+  "lastChecked": "2026-12-13",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14690,6 +14690,78 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-12T19:37:37.682Z",
       "reviewedAt": "2026-12-12T19:51:19.308Z"
+    },
+    {
+      "id": "pmid-43168350",
+      "pmid": "43168350",
+      "doi": "10.1111/liv.71015",
+      "title": "Behaviour Change Techniques in Randomized Controlled Trials of Exercise Interventions for Cirrhosis: A Systematic Review.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Liver international : official journal of the International Association for the Study of the Liver",
+      "summary": "Exercise is increasingly recommended for patients with cirrhosis, yet benefits depend on sustained participation, which varies widely. This review identified behaviour change techniques (BCTs) in randomized controlled trials (RCTs) of exercise in cirrhosis and described patterns in relation to adherence, attrition, and clinical outcomes. A systematic review was conducted according to PRISMA guidelines. Six databas…",
+      "fullDetails": "Exercise is increasingly recommended for patients with cirrhosis, yet benefits depend on sustained participation, which varies widely. This review identified behaviour change techniques (BCTs) in randomized controlled trials (RCTs) of exercise in cirrhosis and described patterns in relation to adherence, attrition, and clinical outcomes. A systematic review was conducted according to PRISMA guidelines. Six databases were searched from inception to October 31, 2025. BCTs were coded using the Behaviour Change Technique Taxonomy version 1 (BCTTv1). Risk of bias was assessed with the Cochrane RoB 2 tool. Nineteen RCTs (n = 961) were included, with 192 BCT instances (30 techniques; median 8 per trial; range 5-21). Instruction on how to perform the behaviour and credible source appeared in all trials; other common techniques were goal setting (n = 15), behavioural practice/rehearsal (n = 14), and graded tasks (n = 14). The most frequent clusters were Goals and Planning (34 instances) and Feedback and Monitoring (30). Six trials defined an adherence target, and adherence was measured as session attendance, completion of a defined proportion of sessions, or attainment of behavioural targets, which are not directly comparable. Supervised programs reported attendance of 82%-97%; home-based and hybrid programs reported 14-100% using mixed definitions. Adherence ≥ 70% was reported in trials with 5-12 BCTs and adherence ≤ 55% in trials with 11-21 BCTs, but this pattern coincided with differences in delivery mode and adherence definition. Attrition ranged from 0% to 35%, excluding two transplant-candidate trials (61%-62%). Ten trials reported a between-group benefit on at least one primary outcome, with no apparent relationship with BCT count. No trial was rated at low risk of bias. Cirrhosis exercise trials primarily use educational and self-regulatory BCTs. Future interventions should evaluate broader BCT selection and supervised or hybrid delivery using standardized adherence definitions and clearer BCT reporting. PROSPERO (CRD42025634775).",
+      "practicalTakeaways": [],
+      "date": "2026 12 12",
+      "status": "Guideline candidate",
+      "references": "Liver international : official journal of the International Association for the Study of the Liver · 2026 12 12 · PMID: 43168350 · DOI: 10.1111/liv.71015",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168350/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-13T19:03:06.307Z"
+    },
+    {
+      "id": "pmid-43168598",
+      "pmid": "43168598",
+      "doi": "10.2147/CIA.S640972",
+      "title": "The Effects of Ciprofol and Propofol on Left Ventricular Outflow Tract Velocity-Time Integrals in Elderly Patients Undergoing Painless Colonoscopy: A Randomized Controlled Trial.",
+      "topic": "keep",
+      "category": "Endoscopy",
+      "source": "Clinical interventions in aging",
+      "summary": "Hypotension is a common complication of propofol sedation for painless colonoscopy in elderly patients. Whether ciprofol differs from propofol with respect to echocardiographic indices related to cardiac output remains unclear. In this prospective, randomized controlled trial, 120 patients aged 65-80 years (ASA I-III) scheduled for elective painless colonoscopy were randomized to ciprofol (0.2-0.5 mg/kg) or propof…",
+      "fullDetails": "Hypotension is a common complication of propofol sedation for painless colonoscopy in elderly patients. Whether ciprofol differs from propofol with respect to echocardiographic indices related to cardiac output remains unclear. In this prospective, randomized controlled trial, 120 patients aged 65-80 years (ASA I-III) scheduled for elective painless colonoscopy were randomized to ciprofol (0.2-0.5 mg/kg) or propofol (1-2 mg/kg) for sedation induction. The primary outcome was left ventricular outflow tract velocity-time integral (LVOT VTI), measured by transthoracic echocardiography 2 minutes after induction. Exploratory analyses examined whether the association between the changes in LVOT VTI and in mean arterial pressure (MAP) differed between the two drugs. A total of 117 patients were analyzed (ciprofol n = 56, propofol n = 61). Two minutes after induction, LVOT VTI was higher with ciprofol (19.1 ± 4.3 vs 16.8 ± 4.1 cm, P = 0.005). Systolic, diastolic, and mean arterial pressures were all higher with ciprofol (all P < 0.05). Hypotension (28.6% vs 49.2%, P = 0.023) and injection pain (3.6% vs 36.1%, P < 0.001) were less frequent with ciprofol, whereas recovery time was longer (8.0 ± 1.2 vs 6.5 ± 1.2 min, P < 0.001). In exploratory analyses, the association between the change in LVOT VTI and the change in MAP differed between groups (interaction P = 0.003). In elderly patients undergoing painless colonoscopy, ciprofol was associated with a smaller decrease in LVOT VTI, a marker of stroke volume and cardiac output, and with more stable hemodynamics than propofol, at the cost of a modestly longer recovery time.",
+      "practicalTakeaways": [],
+      "date": "2026 12 12",
+      "status": "Clinical trial",
+      "references": "Clinical interventions in aging · 2026 12 12 · PMID: 43168598 · DOI: 10.2147/CIA.S640972",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168598/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-13T19:03:06.308Z"
+    },
+    {
+      "id": "pmid-43178233",
+      "pmid": "43178233",
+      "doi": "10.3389/fnut.2026.1959965",
+      "title": "The efficacy of non-pharmacological interventions on non-alcoholic fatty liver disease in adults: an umbrella meta-analysis.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in nutrition",
+      "summary": "Non-alcoholic fatty liver disease (NAFLD) is the most prevalent chronic liver disease worldwide, while the efficacy and evidence certainty of non-pharmacological interventions remain unclear. This umbrella meta-analysis evaluated their effectiveness and credibility in adults with NAFLD. PubMed, Web of Science, Embase, and the Cochrane Library were searched from inception to June 3, 2026. Eligible meta-analyses of…",
+      "fullDetails": "Non-alcoholic fatty liver disease (NAFLD) is the most prevalent chronic liver disease worldwide, while the efficacy and evidence certainty of non-pharmacological interventions remain unclear. This umbrella meta-analysis evaluated their effectiveness and credibility in adults with NAFLD. PubMed, Web of Science, Embase, and the Cochrane Library were searched from inception to June 3, 2026. Eligible meta-analyses of non-pharmacological interventions for NAFLD-related outcomes in adults were included. Study selection and data extraction were conducted according to predefined criteria, while methodological quality and evidence certainty were assessed using AMSTAR-2 and GRADE, respectively. Of the 2,260 records identified, 34 meta-analyses covering 23 distinct non-pharmacological interventions and 183 intervention-outcome associations were included. Dietary interventions, including intermittent fasting, calorie restriction, the Mediterranean diet, and oil-based dietary interventions, were associated with statistically significant changes in liver enzymes, hepatic steatosis, lipid profiles, and metabolic parameters. Similarly, exercise interventions, including resistance training, high-intensity interval training, aerobic training, and combined aerobic-resistance exercise, showed significant effects on selected measures of liver function, intrahepatic fat, body composition, and insulin resistance. Nutritional supplementation with omega-3 fatty acids, vitamin D, curcumin-piperine, Nigella sativa , and resveratrol was associated with changes in selected biochemical and metabolic outcomes. Digital health and complementary interventions also showed significant associations with certain surrogate outcomes. Substantial heterogeneity (I 2 > 50%) was observed in 43.8% of the intervention-outcome associations, whereas publication bias assessment results were unavailable for 56.5% of these intervention-outcome associations. AMSTAR-2 assessment classified 4 meta-analyses as low confidence and 17 as critically low confidence, with none rated as high or moderate. Among the 183 intervention-outcome associations assessed using GRADE, five were supported by high-certainty evidence, while the remaining associations were classified as having moderate, low, or very low certainty. Non-pharmacological interventions, particularly dietary and exercise strategies, were associated with favorable changes in selected NAFLD-related surrogate outcomes. However, evidence certainty varied considerably, and whether these changes translate into clinically meaningful benefits remains uncertain. Further high-quality trials focusing on clinically relevant endpoints are needed. https://www.crd.york.ac.uk/prospero/, identifier CRD420261470715.",
+      "practicalTakeaways": [],
+      "date": "2026 12 12",
+      "status": "Evidence review",
+      "references": "Frontiers in nutrition · 2026 12 12 · PMID: 43178233 · DOI: 10.3389/fnut.2026.1959965",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43178233/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-13T19:03:06.308Z"
+    },
+    {
+      "id": "pmid-43168294",
+      "pmid": "43168294",
+      "doi": "10.4040/jkan.26078",
+      "title": "Effects of a 1-day versus 3-day low-residue diet on bowel preparation quality, colonoscopy outcomes, dietary adherence, and patient satisfaction: a randomized controlled trial.",
+      "topic": "keep",
+      "category": "Endoscopy",
+      "source": "Journal of Korean Academy of Nursing",
+      "summary": "This study compared the effects of 1-day and 3-day low-residue diet (LRD) regimens on bowel preparation quality, adenoma and polyp detection rates, dietary adherence, and patient satisfaction among patients undergoing colonoscopy. This randomized controlled trial was conducted from December 2022 to March 2023. The study protocol was prospectively registered with the Clinical Research Information Service of the Kor…",
+      "fullDetails": "This study compared the effects of 1-day and 3-day low-residue diet (LRD) regimens on bowel preparation quality, adenoma and polyp detection rates, dietary adherence, and patient satisfaction among patients undergoing colonoscopy. This randomized controlled trial was conducted from December 2022 to March 2023. The study protocol was prospectively registered with the Clinical Research Information Service of the Korea National Institute of Health (registration number: KCT0008463). A total of 174 participants were randomly assigned to the experimental (1-day LRD) or control (3-day LRD) group, and 153 participants (n=77 and n=76, respectively) were included in the final analysis. Both groups received a 1-L split-dose polyethylene glycol solution for bowel cleansing. Outcomes included Boston Bowel Preparation Scale scores, adenoma and polyp detection rates, dietary adherence, and satisfaction with the preparation process. Data were analyzed using the chi-square test, Fisher's exact test, and the Mann-Whitney U test. No significant between-group differences were observed in bowel preparation quality (Z=-0.10, p=.919), adenoma detection rate (χ2=0.16, p=.690), or polyp detection rate (χ2=0.55, p=.460). However, the experimental group had significantly higher dietary adherence (χ2=5.52, p=.019) and overall satisfaction (Z=-2.76, p=.006). Willingness to repeat the same preparation method did not differ significantly between groups (χ2=0.02, p=.877). A 1-day LRD regimen showed bowel preparation quality and lesion detection outcomes comparable to those of the conventional 3-day regimen, while improving dietary adherence and overall satisfaction. These findings provide practical evidence to support pre-colonoscopy nursing education and patient-centered bowel preparation.",
+      "practicalTakeaways": [],
+      "date": "2026 12 12",
+      "status": "Clinical trial",
+      "references": "Journal of Korean Academy of Nursing · 2026 12 12 · PMID: 43168294 · DOI: 10.4040/jkan.26078",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43168294/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-13T19:03:06.308Z"
     }
   ]
 }
