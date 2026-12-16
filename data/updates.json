@@ -14784,8 +14784,9 @@
       "status": "Evidence review",
       "references": "Frontiers in pharmacology · 2026 12 15 · PMID: 43189656 · DOI: 10.3389/fphar.2026.1991727",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43189656/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-16T00:20:38.138Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-16T00:20:38.138Z",
+      "reviewedAt": "2026-12-16T05:31:56.078Z"
     },
     {
       "id": "pmid-43189287",
@@ -14802,8 +14803,9 @@
       "status": "Guideline candidate",
       "references": "Frontiers in oncology · 2026 12 15 · PMID: 43189287 · DOI: 10.3389/fonc.2026.1903044",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43189287/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-16T00:20:38.138Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-16T00:20:38.138Z",
+      "reviewedAt": "2026-12-16T05:31:56.078Z"
     }
   ]
 }
