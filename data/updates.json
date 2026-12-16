@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-14",
+  "lastChecked": "2026-12-16",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14768,6 +14768,42 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-13T19:03:06.308Z",
       "reviewedAt": "2026-12-13T19:13:38.885Z"
+    },
+    {
+      "id": "pmid-43189656",
+      "pmid": "43189656",
+      "doi": "10.3389/fphar.2026.1991727",
+      "title": "NAT2 acetylator genotypes and anti-tuberculosis drug-induced liver injury: a systematic review and revised meta-analysis.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in pharmacology",
+      "summary": "NAT2 acetylator genotypes may influence anti-tuberculosis drug-induced liver injury (AT-DILI), but phenotype definitions and comparator groups vary. We reassessed published genotype-stratified evidence using a reconstructed PubMed search, public CENTRAL records, selected citation tracing, and supplementary grey-literature searches, retaining a publication cutoff of 28 August 2026. Operational ultra-slow acetylator…",
+      "fullDetails": "NAT2 acetylator genotypes may influence anti-tuberculosis drug-induced liver injury (AT-DILI), but phenotype definitions and comparator groups vary. We reassessed published genotype-stratified evidence using a reconstructed PubMed search, public CENTRAL records, selected citation tracing, and supplementary grey-literature searches, retaining a publication cutoff of 28 August 2026. Operational ultra-slow acetylators carried *6/*6, *6/*7, or *7/*7. Clearly defined study-specific outcomes were retained, with stricter-definition sensitivity analyses. Otherwise eligible reports with unreported population exclusions were flagged; known non-separable ineligible populations were excluded from the primary pool. We calculated random-effects odds ratios (ORs), prediction intervals, and direct comparisons with other slow acetylators. Nineteen reports comprising 19 cohort contrasts and 4,753 classifiable participants contributed to the primary comparison. Ultra-slow acetylators had higher pooled odds than other genotypes [OR 3.99 (95% CI 2.55-6.27); I2 = 72.5%], with a wide 95% prediction interval (0.69-23.01). The full direct comparison with other slow acetylators remained inconclusive [16 reports, 1,331 participants; OR 1.56 (95% CI 0.98-2.49)]. Excluding the two cross-sectional working classifications yielded a positive but exploratory direct comparison. Egger's test indicated a small-study/asymmetry signal (p = 0.043), not proof of publication bias. Explicit-eligibility and comprehensive-sequencing restrictions retained three and two reports, respectively. Thirty-one sought reports or required sections remained incompletely available. Retrieved evidence supports an association with AT-DILI but does not establish excess risk over other slow acetylators or a dose-response gradient. Heterogeneity, unadjusted estimates, source availability, and classification uncertainty limit clinical application; prospective intervention studies are needed. https://www.crd.york.ac.uk/PROSPERO/view/CRD420261490487, identifier CRD420261490487.",
+      "practicalTakeaways": [],
+      "date": "2026 12 15",
+      "status": "Evidence review",
+      "references": "Frontiers in pharmacology · 2026 12 15 · PMID: 43189656 · DOI: 10.3389/fphar.2026.1991727",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43189656/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-16T00:20:38.138Z"
+    },
+    {
+      "id": "pmid-43189287",
+      "pmid": "43189287",
+      "doi": "10.3389/fonc.2026.1903044",
+      "title": "Summary of the best evidence for image-guided ablation therapy of primary and metastatic liver tumors.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in oncology",
+      "summary": "Image-guided ablation therapy is a key minimally invasive treatment for primary and metastatic liver tumors, yet its clinical application is challenged by variable indications, technique selection, and complication management. This study aimed to systematically integrate the best current evidence to standardize clinical practice. This umbrella review and guideline synthesis systematically searched major databases…",
+      "fullDetails": "Image-guided ablation therapy is a key minimally invasive treatment for primary and metastatic liver tumors, yet its clinical application is challenged by variable indications, technique selection, and complication management. This study aimed to systematically integrate the best current evidence to standardize clinical practice. This umbrella review and guideline synthesis systematically searched major databases and guideline websites (2015-2026). Literature quality was assessed using AGREE II and JBI tools, with evidence graded via GRADE and JBI pre-grading systems. 46 publications (11 guidelines, 13 expert consensuses, 17 systematic reviews, 5 clinical decision tools) yielded 38 best-evidence statements. For primary tumors, evidence covers indications, survival outcomes, and technique comparisons. For metastases, evidence addresses colorectal and breast cancer treatments. Image-guided ablation is a versatile component within multidisciplinary liver tumor management. Its role evolves from precision-based options for primary cancer to integrated tools with systemic therapy for metastases. Clinical application should prioritize complete ablation under a Multidisciplinary Team framework. https://osf.io/, Open Science Framework [10.17605/OSF.IO/MBFUY].",
+      "practicalTakeaways": [],
+      "date": "2026 12 15",
+      "status": "Guideline candidate",
+      "references": "Frontiers in oncology · 2026 12 15 · PMID: 43189287 · DOI: 10.3389/fonc.2026.1903044",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43189287/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-16T00:20:38.138Z"
     }
   ]
 }
