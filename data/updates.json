@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-17",
+  "lastChecked": "2026-12-18",
   "items": [
     {
       "id": "pmid-42486794",
@@ -14806,6 +14806,60 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-16T00:20:38.138Z",
       "reviewedAt": "2026-12-16T05:31:56.078Z"
+    },
+    {
+      "id": "pmid-43194731",
+      "pmid": "43194731",
+      "doi": "10.62713/aic.4692",
+      "title": "Endovascular Rectal Artery Embolisation for Symptomatic Goligher Grade II-III Internal Haemorrhoids: A Systematic Review of Clinical Outcomes, Technical Approaches, and Patient Selection.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "Annali italiani di chirurgia",
+      "summary": "To synthesise evidence on the feasibility, clinical outcomes, recurrence, reintervention, and safety of rectal artery embolisation (RAE) for symptomatic Goligher grade II-III internal haemorrhoids. PubMed, Embase, Web of Science, Scopus, and reference lists were searched from inception to 15 June 2026. Randomised and non-randomised comparative studies, cohorts, and clinical case series were eligible. Mixed-grade s…",
+      "fullDetails": "To synthesise evidence on the feasibility, clinical outcomes, recurrence, reintervention, and safety of rectal artery embolisation (RAE) for symptomatic Goligher grade II-III internal haemorrhoids. PubMed, Embase, Web of Science, Scopus, and reference lists were searched from inception to 15 June 2026. Randomised and non-randomised comparative studies, cohorts, and clinical case series were eligible. Mixed-grade studies were included only when grade II-III outcomes were separately extractable. Findings were synthesised descriptively. Risk of bias was assessed using RoB 2 and Methodological Index for Non-Randomised Studies (MINORS), and certainty using Grading of Recommendations Assessment, Development and Evaluation (GRADE). Thirteen eligible publications represented 11 distinct cohort clusters. Using the largest report to represent each linked cluster, the evidence base described 255 RAE-treated participants across one randomised trial, two non-randomised comparative cohorts, and eight single-arm studies. Technical success ranged from 90% to 100% across individual studies, indicating procedural feasibility rather than a pooled estimate. Most studies reported short-term improvement in bleeding symptoms or clinical scores, but heterogeneous definitions, follow-up periods, and predominantly uncontrolled designs precluded estimation of a common clinical effect or durability. The randomised trial reported less early postoperative pain after RAE, whereas 12-month satisfaction favoured surgery. A non-randomised comparison with procedure for prolapse and haemorrhoids (PPH) also reported less early pain after RAE but was limited by substantial baseline imbalance. Two serious complications occurred in separate cohorts. RAE appears technically feasible in selected patients, particularly when bleeding is a major symptom. However, long-term effectiveness, comparative superiority, and safety remain uncertain. Larger multicentre prospective comparative studies with standardised outcomes and adequate long-term follow-up are required.",
+      "practicalTakeaways": [],
+      "date": "2026 12 17",
+      "status": "Guideline candidate",
+      "references": "Annali italiani di chirurgia · 2026 12 17 · PMID: 43194731 · DOI: 10.62713/aic.4692",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43194731/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-18T10:31:24.514Z"
+    },
+    {
+      "id": "pmid-43201059",
+      "pmid": "43201059",
+      "doi": "10.3389/fphar.2026.1912469",
+      "title": "Ferroptosis as a therapeutic target for liver fibrosis: a bibliometric and visual analysis of global research.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in pharmacology",
+      "summary": "Ferroptosis, an iron-dependent form of regulated cell death, has been identified as a pivotal mechanism in the progression of liver fibrosis. Ferroptosis has emerged as a novel therapeutic target for anti-fibrotic drug discovery against liver fibrosis. However, the lack of a systematic overview of current research in this field has hampered the development of targeted drugs. We performed a comprehensive bibliometr…",
+      "fullDetails": "Ferroptosis, an iron-dependent form of regulated cell death, has been identified as a pivotal mechanism in the progression of liver fibrosis. Ferroptosis has emerged as a novel therapeutic target for anti-fibrotic drug discovery against liver fibrosis. However, the lack of a systematic overview of current research in this field has hampered the development of targeted drugs. We performed a comprehensive bibliometric analysis based on data from the Web of Science Core Collection (WoSCC), and validated the main results using the Scopus database. Publication trends, collaboration networks, keyword co-occurrence and research hotspots were systematically analyzed. The analysis included a total of 191 eligible publications from the Web of Science database. China and the United States emerged as the leading contributors, demonstrating a trend of increasing international collaboration. Keyword analysis identified ferroptosis, liver fibrosis, hepatic stellate cells, oxidative stress, iron overload, lipid peroxidation, autophagy, and ferritinophagy as the central research themes. Emerging research directions include ferroptosis-targeted therapeutic strategies, lipid peroxidation pathways, and GPX4/Nrf2-related signaling pathways. Thematic evolution analysis revealed a transition in research focus from fundamental mechanistic investigation to translational medicine and therapeutic research. Among these, active ingredients derived from traditional Chinese medicine, such as dihydroartemisinin and artesunate-have emerged as popular research subjects. Ferroptosis and its key GPX4/Nrf2 pathways are promising pharmacological targets for liver fibrosis treatment. Current drug development is hindered by poorly elucidated cell-type-specific mechanisms and the absence of standardized clinical biomarkers. This bibliometric analysis offers useful references for developing anti-fibrotic drugs and natural products targeting ferroptosis.",
+      "practicalTakeaways": [],
+      "date": "2026 12 17",
+      "status": "New publication",
+      "references": "Frontiers in pharmacology · 2026 12 17 · PMID: 43201059 · DOI: 10.3389/fphar.2026.1912469",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43201059/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-18T10:31:24.515Z"
+    },
+    {
+      "id": "pmid-43204969",
+      "pmid": "43204969",
+      "doi": "10.1016/j.maturitas.2026.109204",
+      "title": "Managing menopause in the context of liver health: An expert consensus statement.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Maturitas",
+      "summary": "Liver health is increasingly recognised as a critical component of comprehensive menopause care. Oestrogen deficiency is associated with adverse hepatic metabolic alterations, including increased prevalence of metabolic dysfunction-associated steatotic liver disease, modest elevations in aminotransferase levels, and an increased risk of hepatic fibrosis. Yet, clinical guidance on hepatic assessment and therapeutic…",
+      "fullDetails": "Liver health is increasingly recognised as a critical component of comprehensive menopause care. Oestrogen deficiency is associated with adverse hepatic metabolic alterations, including increased prevalence of metabolic dysfunction-associated steatotic liver disease, modest elevations in aminotransferase levels, and an increased risk of hepatic fibrosis. Yet, clinical guidance on hepatic assessment and therapeutic monitoring in menopausal women remains limited. This consensus statement, developed by a multidisciplinary expert panel, synthesises evidence identified through a structured literature search of PubMed/MEDLINE and EMBASE through February 2026. Recommendations were formulated through structured expert consensus aligned with approved product labelling information. The statement evaluates the hepatic implications of menopausal hormone therapy, non-hormonal vasomotor therapies, herbal and dietary supplements, and osteoporosis medications. A pragmatic, risk-stratified algorithm is proposed for baseline evaluation, therapeutic selection, monitoring, and referral. Twenty expert consensus recommendations are presented, along with a structured five-step clinical care pathway. These recommendations aim to reduce practice variability, support safe prescribing, and facilitate timely identification of clinically significant hepatic abnormalities in midlife women.",
+      "practicalTakeaways": [],
+      "date": "2026 12 17",
+      "status": "Guideline candidate",
+      "references": "Maturitas · 2026 12 17 · PMID: 43204969 · DOI: 10.1016/j.maturitas.2026.109204",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43204969/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-18T10:31:24.515Z"
     }
   ]
 }
