@@ -14969,8 +14969,9 @@
       "status": "Clinical trial",
       "references": "BMC gastroenterology · 2026 12 18 · PMID: 43206723 · DOI: 10.1186/s12876-026-05420-1",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206723/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-19T10:06:03.794Z"
     },
     {
       "id": "pmid-43199912",
@@ -15023,8 +15024,9 @@
       "status": "Guideline candidate",
       "references": "BMC public health · 2026 12 18 · PMID: 43206836 · DOI: 10.1186/s12889-026-29716-9",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206836/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-19T10:06:03.794Z"
     },
     {
       "id": "pmid-43206989",
@@ -15059,8 +15061,9 @@
       "status": "Clinical trial",
       "references": "Langenbeck's archives of surgery · 2026 12 18 · PMID: 43199632 · DOI: 10.1007/s00423-026-04261-6",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43199632/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.728Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-19T10:01:01.728Z",
+      "reviewedAt": "2026-12-19T10:06:03.794Z"
     }
   ]
 }
