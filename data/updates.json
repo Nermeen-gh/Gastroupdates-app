@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20",
+  "lastChecked": "2026-12-21",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15155,6 +15155,24 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206575/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-20T10:07:11.981Z"
+    },
+    {
+      "id": "pmid-43217612",
+      "pmid": "43217612",
+      "doi": "10.15403/jgld-6965",
+      "title": "N-Acetylcysteine in Non-acetaminophen-induced Acute Liver Failure: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Journal of gastrointestinal and liver diseases : JGLD",
+      "summary": "Non-acetaminophen-induced (NAI) acute liver failure (ALF) remains a clinical challenge with high morbidity and mortality. While N-acetylcysteine (NAC) is well established for acetaminophen toxicity, its efficacy in NAI-ALF remains uncertain. This umbrella review aims to critically evaluate existing meta-analyses on NAC use in NAI-ALF, assess methodological quality, quantify study overlap, and synthesize findings r…",
+      "fullDetails": "Non-acetaminophen-induced (NAI) acute liver failure (ALF) remains a clinical challenge with high morbidity and mortality. While N-acetylcysteine (NAC) is well established for acetaminophen toxicity, its efficacy in NAI-ALF remains uncertain. This umbrella review aims to critically evaluate existing meta-analyses on NAC use in NAI-ALF, assess methodological quality, quantify study overlap, and synthesize findings related to efficacy and safety. A comprehensive search of the literature was performed using PubMed, Google Scholar, Scopus, and Web of Science from their inception to April 2025 to identify eligible systematic reviews and meta-analyses. Studies were included if they involved adult patients with NAI-ALF who received NAC by any administration route. The quality of the included reviews was evaluated using the AMSTAR-2 tool, and the degree of overlap among primary studies was determined using the corrected covered area (CCA). Five meta-analyses comprising a total of 3,778 participants were included in the review. Across these analyses, NAC demonstrated a significant improvement in transplant-free survival in four of the five studies and was associated with shorter hospital stays in three. Mortality outcomes were mixed: some reviews demonstrated significant reductions, while others found non-significant trends. The CCA revealed very high study overlap (15%), and AMSTAR-2 assessments indicated moderate to low methodological quality across reviews. Adverse effects were generally mild and infrequent. NAC appears to improve transplant-free survival and reduce hospitalization duration in NAI-ALF, though evidence for mortality reduction remains inconsistent. Despite promising trends, findings are limited by overlapping studies and methodological variability. Further high-quality randomized controlled trials are needed to confirm these benefits and guide clinical decision-making.",
+      "practicalTakeaways": [],
+      "date": "2026 12 20",
+      "status": "Clinical trial",
+      "references": "Journal of gastrointestinal and liver diseases : JGLD · 2026 12 20 · PMID: 43217612 · DOI: 10.15403/jgld-6965",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217612/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-21T11:47:16.026Z"
     }
   ]
 }
