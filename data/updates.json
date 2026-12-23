@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-22",
+  "lastChecked": "2026-12-23",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15353,6 +15353,78 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43218675/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-22T11:34:24.653Z"
+    },
+    {
+      "id": "pmid-43225992",
+      "pmid": "43225992",
+      "doi": "10.1111/jvh.70285",
+      "title": "HBV-Infected Mothers in the United States Have an Increased Risk of Adverse Pregnancy Outcomes: Systematic Review and Meta-Analysis.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Journal of viral hepatitis",
+      "summary": "The United States is unique in its epidemiological risk factors for HBV infection and resource-rich obstetric management. We conducted a systematic review and meta-analysis to evaluate the prevalence and risk of adverse pregnancy outcomes (APO) and adverse neonatal outcomes (ANO) in HBV-infected mothers in the United States. We searched 3 databases for studies published between January 1, 2008 and March 1, 2026. A…",
+      "fullDetails": "The United States is unique in its epidemiological risk factors for HBV infection and resource-rich obstetric management. We conducted a systematic review and meta-analysis to evaluate the prevalence and risk of adverse pregnancy outcomes (APO) and adverse neonatal outcomes (ANO) in HBV-infected mothers in the United States. We searched 3 databases for studies published between January 1, 2008 and March 1, 2026. All studies of HBV-infected women from a United States population reporting on at least one APO or ANO of interest were included. Rates of APOs and ANOs between HBV-infected and non-infected mothers were compared via a meta-analysis of dichotomous events. Our systematic review and meta-analysis included 7 studies, totaling 61,505 HBV-infected mothers. Preterm birth/labor (10%) and gestational diabetes mellitus (GDM) (8%) were the most common APOs, and small for gestational age (20%) was the most common ANO. Compared to non-infected mothers, HBV-infected mothers had an increased risk of GDM (OR 1.91, p < 0.001), intrauterine growth restriction (OR 1.07, p = 0.01), and overall risk of any APO (OR 1.73, p < 0.01). There is high to moderate quality evidence to suggest that HBV-infected mothers and their infants in the United States may be at increased risk of APOs in general, especially GDM and intrauterine growth restriction; this should be incorporated into counselling of individuals with HBV during pregnancy. Future studies should explore whether antiviral treatment during pregnancy can mitigate the risk of these APO/ANOs.",
+      "practicalTakeaways": [],
+      "date": "2026 12 22",
+      "status": "Evidence review",
+      "references": "Journal of viral hepatitis · 2026 12 22 · PMID: 43225992 · DOI: 10.1111/jvh.70285",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43225992/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-23T11:27:51.713Z"
+    },
+    {
+      "id": "pmid-43230182",
+      "pmid": "43230182",
+      "doi": "10.2147/DDDT.S634430",
+      "title": "Effect of Oliceridine Supplementation on Propofol Requirements During Gastroscopy: A Double-Blind, Dose-Response Study.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "Drug design, development and therapy",
+      "summary": "Propofol-opioid gastroscopy sedation causes dose-dependent hypotension and hypoxemia, aggravated by conventional opioids. Oliceridine, a biased μ-opioid agonist, may lower cardiorespiratory risk. During titrated propofol administration, the oliceridine dose yielding minimal propofol EC 5 0 remains unclear. This double-blind dose-response trial evaluated whether oliceridine reduces, in a dose-related manner, the pr…",
+      "fullDetails": "Propofol-opioid gastroscopy sedation causes dose-dependent hypotension and hypoxemia, aggravated by conventional opioids. Oliceridine, a biased μ-opioid agonist, may lower cardiorespiratory risk. During titrated propofol administration, the oliceridine dose yielding minimal propofol EC 5 0 remains unclear. This double-blind dose-response trial evaluated whether oliceridine reduces, in a dose-related manner, the propofol effect-site concentration (Ce pr ₒ p ) required to suppress procedural movement. One hundred fifty patients were randomized to oliceridine 0.005, 0.01, 0.015, 0.02 mg/kg or sufentanil 0.1 μg/kg (n = 30/group). Target-controlled propofol was titrated by 0.5 μg/mL increments. Primary endpoint: propofol EC 5 0 via modified-Dixon analysis. Sensitivity analyses included isotonic and probit regression. No pre-specified Emax model or equivalence testing against sufentanil was performed. Oliceridine numerically decreased propofol EC 5 0 in a dose-related manner up to 0.015 mg/kg, with slight EC 5 0 elevation at 0.02 mg/kg. The 0.015 mg/kg group achieved 14.0% EC 5 0 reduction vs 0.005 mg/kg group. No statistically significant difference in EC 5 0 was detected between 0.015 mg/kg oliceridine and sufentanil, though clinical equivalence could not be confirmed. Sufentanil was associated with lower propofol consumption compared with oliceridine 0.005 mg/kg and oliceridine 0.02 mg/kg; differences vs oliceridine 0.01 mg/kg and 0.015 mg/kg were not statistically significant. Exploratory safety analyses demonstrated lower hypotension incidence in all oliceridine groups following Bonferroni-adjusted pairwise comparisons, whereas pairwise comparisons for hypoxia yielded no significant differences. Wake-up time did not differ significantly between groups (P = 0.12). Notably, the trial was not powered for safety endpoints; all safety findings remain exploratory. 0.015 mg/kg oliceridine was the lowest tested dose associated with the minimum observed propofol EC 5 0 for gastroscopy sedation. A saturating pharmacodynamic threshold could not be statistically verified, and observed cardiorespiratory safety signals require validation in large multicenter trials. This double blind randomized trial evaluated four doses of oliceridine combined with titrated propofol for gastroscopy sedation, differing from prior fixed dose studies.Among tested doses, oliceridine 0.015 mg/kg produced the lowest observed propofol median effective concentration (EC 5 0 ), though we could not statistically confirm a pharmacodynamic saturation threshold.No statistically significant difference in propofol sparing effect was detected between 0.015 mg/kg oliceridine and 0.1 μg/kg sufentanil; clinical equivalence cannot be established.Lower hypoxia and hypotension rates were observed with oliceridine, but these exploratory safety findings require large multicenter validation.",
+      "practicalTakeaways": [],
+      "date": "2026 12 23",
+      "status": "Clinical trial",
+      "references": "Drug design, development and therapy · 2026 12 23 · PMID: 43230182 · DOI: 10.2147/DDDT.S634430",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43230182/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-23T11:27:51.714Z"
+    },
+    {
+      "id": "pmid-43229022",
+      "pmid": "43229022",
+      "doi": "10.1186/s12885-026-17168-8",
+      "title": "Quality of clinical practice guidelines on precision oncology in biliary tract cancers: a systematic review using AGREE II and AGREE-REX.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "BMC cancer",
+      "summary": "Precision oncology in biliary tract cancers (BTCs) requires more than identifying actionable biomarkers: clinical practice guidelines must connect who and how to test with the treatment or trial action that follows a positive result. We systematically evaluated contemporary BTC guidelines for methodological quality, recommendation quality, and completeness of this testing-to-treatment pathway. Eight databases and…",
+      "fullDetails": "Precision oncology in biliary tract cancers (BTCs) requires more than identifying actionable biomarkers: clinical practice guidelines must connect who and how to test with the treatment or trial action that follows a positive result. We systematically evaluated contemporary BTC guidelines for methodological quality, recommendation quality, and completeness of this testing-to-treatment pathway. Eight databases and 13 guideline repositories or society websites were searched for guidance published or updated from January 2016 to June 2026. Linked reports were grouped into guideline families. Three appraisers independently applied AGREE II and separate AGREE-REX clusters for molecular Testing and biomarker-directed Treatment. A prespecified 12-topic matrix mapped cross-guideline support; explicit or conditional recommendations counted as primary support, and clinical-trial-only recommendations were included in sensitivity analyses. Historical reliability used original pre-discussion ratings; a separate revision-stage sensitivity included de novo Italian Cluster A ratings. Thirty reports formed 27 guideline families. Of 1,107 appraisal targets, 54 were structurally not applicable. AGREE II medians were highest for clarity of presentation (98.1%) and scope and purpose (88.9%), while patient/public involvement, updating, monitoring/audit, and external review were weaker. Values and preferences was the lowest AGREE-REX domain in both clusters. Broad molecular profiling/next-generation sequencing Testing was supported by 18/27 families. Treatment support was highest for MSI-H/dMMR (20/27), FGFR2 (17/27), and IDH1 (16/27); HER2 was 12/26 after one unclassifiable unit was excluded. Testing and Treatment support diverged for several topics. Historical ICC(A,3) values ranged from 0.918 to 0.960; the 22-family Cluster A revision-stage sensitivity estimate was 0.925. Exploratory subgroup estimates were imprecise. Contemporary BTC guidelines often provide clear individual recommendations but do not consistently specify complete precision-oncology pathways. Separating Testing from Treatment reveals coverage differences, which do not themselves indicate lower recommendation quality. Future guidance should link testing indication, timing, and method to post-test clinical action while strengthening patient involvement, evidence-to-decision reporting, resource-sensitive implementation, audit indicators, conflict management, and prospective updating. CRD420261438683.",
+      "practicalTakeaways": [],
+      "date": "2026 12 23",
+      "status": "Guideline candidate",
+      "references": "BMC cancer · 2026 12 23 · PMID: 43229022 · DOI: 10.1186/s12885-026-17168-8",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229022/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-23T11:27:51.714Z"
+    },
+    {
+      "id": "pmid-43229352",
+      "pmid": "43229352",
+      "doi": "10.1186/s13643-026-03263-1",
+      "title": "What predicts liver transplant success? A systematic review of variables and postoperative outcomes.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Systematic reviews",
+      "summary": "Liver transplantation is a life-saving treatment for end-stage liver disease. However, the shortage of organs and complexity of donor-recipient matching remain major challenges. Accurate pre-transplant assessment of matching variables is crucial to improve allocation and enhance outcomes such as patient survival, graft survival, and reduced dysfunction. To systematically review evidence on donor-recipient matching…",
+      "fullDetails": "Liver transplantation is a life-saving treatment for end-stage liver disease. However, the shortage of organs and complexity of donor-recipient matching remain major challenges. Accurate pre-transplant assessment of matching variables is crucial to improve allocation and enhance outcomes such as patient survival, graft survival, and reduced dysfunction. To systematically review evidence on donor-recipient matching variables that predict patient survival, graft survival, and graft dysfunction in adult liver transplantation from brain-dead cadaveric donors. This systematic review followed PRISMA and MOOSE guidelines and was registered in PROSPERO (CRD42024593301). A comprehensive literature search was conducted in June 2024 using PubMed, LILACS, and Medline Ovid. Eligible studies were selected using PECOS criteria. Two independent reviewers conducted study screening, and data extraction, the risk of bias, and methodological quality of included studies were assessed using the Joanna Briggs Institute (JBI) Critical Appraisal Checklist for Cohort Studies Certainty of evidence was evaluated using the GRADE framework. From 735 records, 8 retrospective cohort studies met inclusion criteria. Variables associated with patient survival included recipient age, hepatitis C infection, retransplantation within 30 days, and low platelet count. Graft survival was influenced by MELD score, donor age, cold ischemia time, retransplantation, sex mismatch, and blood type. Graft dysfunction was related to recipient and donor age, hepatitis C, retransplantation, ischemia time, and low platelet count. Meta-analysis was not feasible. Post-transplant outcomes are multifactorial. Developing robust, multidimensional donor-recipient matching strategies is essential to optimize liver transplant success and organ utilization.",
+      "practicalTakeaways": [],
+      "date": "2026 12 23",
+      "status": "Guideline candidate",
+      "references": "Systematic reviews · 2026 12 23 · PMID: 43229352 · DOI: 10.1186/s13643-026-03263-1",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229352/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-23T11:27:51.714Z"
     }
   ]
 }
