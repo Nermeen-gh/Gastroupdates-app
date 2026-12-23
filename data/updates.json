@@ -14879,8 +14879,9 @@
       "status": "Clinical trial",
       "references": "Medicine · 2026 12 18 · PMID: 43210621 · DOI: 10.1097/MD.0000000000052029",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43210621/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.725Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-19T10:01:01.725Z",
+      "reviewedAt": "2026-12-23T15:51:15.843Z"
     },
     {
       "id": "pmid-43203315",
@@ -15081,8 +15082,9 @@
       "status": "Clinical trial",
       "references": "BMC medical education · 2026 12 19 · PMID: 43206863 · DOI: 10.1186/s12909-026-10392-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206863/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-20T10:07:11.981Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-20T10:07:11.981Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43213933",
@@ -15099,8 +15101,9 @@
       "status": "Clinical trial",
       "references": "Frontiers in nutrition · 2026 12 19 · PMID: 43213933 · DOI: 10.3389/fnut.2026.2020874",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213933/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-20T10:07:11.981Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-20T10:07:11.981Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43213724",
@@ -15117,8 +15120,9 @@
       "status": "Clinical trial",
       "references": "Frontiers in medicine · 2026 12 19 · PMID: 43213724 · DOI: 10.3389/fmed.2026.1940741",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213724/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-20T10:07:11.981Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-20T10:07:11.981Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43209827",
@@ -15153,8 +15157,9 @@
       "status": "Guideline candidate",
       "references": "Techniques in coloproctology · 2026 12 19 · PMID: 43206575 · DOI: 10.1007/s10151-026-03415-4",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206575/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-20T10:07:11.981Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-20T10:07:11.981Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43217612",
@@ -15171,8 +15176,9 @@
       "status": "Clinical trial",
       "references": "Journal of gastrointestinal and liver diseases : JGLD · 2026 12 20 · PMID: 43217612 · DOI: 10.15403/jgld-6965",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217612/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-21T11:47:16.026Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-21T11:47:16.026Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43221514",
@@ -15189,8 +15195,9 @@
       "status": "Clinical trial",
       "references": "Hepatology communications · 2026 12 21 · PMID: 43221514 · DOI: 10.1097/HC9.0000000000001087",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43221514/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.651Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.651Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43223591",
@@ -15225,8 +15232,9 @@
       "status": "Guideline candidate",
       "references": "Journal of gastrointestinal and liver diseases : JGLD · 2026 12 21 · PMID: 43217613 · DOI: 10.15403/jgld-6962",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43217613/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.651Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.651Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43213930",
@@ -15243,8 +15251,9 @@
       "status": "Guideline candidate",
       "references": "Frontiers in public health · 2026 12 21 · PMID: 43213930 · DOI: 10.3389/fpubh.2026.1986248",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43213930/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.652Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.652Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43224857",
@@ -15261,8 +15270,9 @@
       "status": "Evidence review",
       "references": "Neurogastroenterology and motility · 2026 12 22 · PMID: 43224857 · DOI: 10.1111/nmo.70533",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43224857/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.652Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.652Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43222495",
@@ -15297,8 +15307,9 @@
       "status": "Evidence review",
       "references": "World journal of surgical oncology · 2026 12 22 · PMID: 43224450 · DOI: 10.1186/s12957-026-04582-2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43224450/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.652Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.652Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43224369",
@@ -15333,8 +15344,9 @@
       "status": "Guideline candidate",
       "references": "BMC gastroenterology · 2026 12 21 · PMID: 43224181 · DOI: 10.1186/s12876-026-05411-2",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43224181/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.653Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-22T11:34:24.653Z",
+      "reviewedAt": "2026-12-23T15:51:15.844Z"
     },
     {
       "id": "pmid-43218675",
