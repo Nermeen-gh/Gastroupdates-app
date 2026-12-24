@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23",
+  "lastChecked": "2026-12-24",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15437,6 +15437,78 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229352/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-23T11:27:51.714Z"
+    },
+    {
+      "id": "pmid-43235684",
+      "pmid": "43235684",
+      "doi": "10.3760/cma.j.cn112152-20260417-00194",
+      "title": "[Fruquintinib versus regorafenib in the treatment of metastatic colorectal cancer: a matching-adjusted indirect comparison].",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "Zhonghua zhong liu za zhi [Chinese journal of oncology]",
+      "summary": "Objective: To investigate the relative efficacy of fruquintinib versus regorafenib in patients with previously treated metastatic colorectal cancer (mCRC) using a matching-adjusted indirect comparison (MAIC). Methods: This study used an unanchored MAIC design. Individual patient data (IPD) for fruquintinib were obtained from the phase Ⅲ FRESCO trial. Aggregate data for regorafenib were derived from the Chinese sub…",
+      "fullDetails": "Objective: To investigate the relative efficacy of fruquintinib versus regorafenib in patients with previously treated metastatic colorectal cancer (mCRC) using a matching-adjusted indirect comparison (MAIC). Methods: This study used an unanchored MAIC design. Individual patient data (IPD) for fruquintinib were obtained from the phase Ⅲ FRESCO trial. Aggregate data for regorafenib were derived from the Chinese subgroup analysis of the CONCUR trial (CONCUR China). Based on five prognostic factors significantly associated with progression-free survival (PFS) in the FRESCO trial-Eastern Cooperative Oncology Group (ECOG) performance status (PS) score, time from diagnosis to randomization, KRAS mutation status, history of prior anti-vascular endothelial growth factor (VEGF) therapy, and number of metastatic sites-patients in the fruquintinib arm of the FRESCO trial were weighted so that their weighted baseline characteristics matched the aggregate baseline characteristics of patients in CONCUR China. Individual patient data for the regorafenib group were reconstructed from the survival curves of CONCUR China using digitization software (reconstructed IPD). The primary endpoint was PFS, and secondary endpoints included PFS subgroup analysis and overall survival (OS). Weighted Cox proportional hazards models were used to compare PFS and OS between the two groups. Results: After matching adjustment, all five prognostic factors (ECOG PS score, time from diagnosis to randomization, KRAS mutation status, history of prior anti-VEGF therapy, and number of metastatic sites) achieved good balanced between the two groups (standardized mean difference <0.1). The effective sample size (ESS) of the fruquintinib group was 157 (56% of the original 278 patients). Compared with regorafenib, the fruquintinib group showed superior PFS ( HR =0.66, 95% CI : 0.49-0.89; Wald χ 2 =6.14, P =0.012). Reconstructed IPD showed that median PFS was 2.0 months (95% CI : 1.83-3.29 months) in the regorafenib group and 1.7 months (95% CI : 1.65-1.81 months) in the placebo group, with an HR (regorafenib vs placebo) of 0.32 (95% CI : 0.22-0.45). OS in the fruquintinib group showed a trend toward superiority over regorafenib, but the difference did not reach statistical significance ( HR =0.81, 95% CI : 0.60-1.10; Wald χ 2 =1.81, P =0.179). Subgroup analysis showed that the PFS benefit of fruquintinib was more pronounced in male patients ( HR =0.50, 95% CI : 0.26-0.95; Wald χ 2 =4.40, P =0.036) and patients with KRAS wild-type tumors ( HR =0.39, 95% CI : 0.20-0.77; Wald χ 2 =7.50, P =0.006). Conclusion: MAIC analysis indicates that, for patients with previously treated mCRC, fruquintinib is superior to regorafenib in PFS with statistically significant difference, and a numerical advantage is observed in OS. 目的： 探讨匹配调整间接比较（MAIC）评估呋喹替尼对比瑞戈非尼在既往治疗失败转移性结直肠癌（mCRC）患者中的相对疗效。 方法： 研究采用非锚定MAIC设计。个体患者数据（IPD）来源于呋喹替尼Ⅲ期FRESCO研究，瑞戈非尼汇总数据来源于CONCUR研究中国亚组分析（CONCUR中国）。基于FRESCO研究中与无进展生存时间（PFS）显著相关的5个预后因素［美国东部肿瘤协作组（ECOG）功能状态（PS）评分、诊断至随机化时间、KRAS突变状态、既往抗血管内皮生长因子（VEGF）治疗史及转移灶数量］，对FRESCO研究呋喹替尼组患者进行加权，使其加权后基线特征与CONCUR中国患者的汇总基线特征相匹配。通过数字化软件从CONCUR中国的生存曲线中重建瑞戈非尼组个体患者数据（重建IPD）。主要研究终点为PFS，次要终点包括PFS亚组分析和总生存时间（OS）。采用加权Cox比例风险模型比较两组患者PFS和OS。 结果： 经匹配调整后，所有5个预后因素（ECOG PS评分、诊断至随机化时间、KRAS突变状态、既往抗VEGF治疗史及转移灶数量）在两组间均达到良好平衡（绝对标准化均数差＜0.1）。匹配后呋喹替尼组有效样本量为157（占原样本278例的56%）。与瑞戈非尼相比，呋喹替尼组显示出更优的PFS（ HR =0.66，95% CI ：0.49～0.89， Wald χ ²=6.14， P =0.012）。重建IPD显示，瑞戈非尼组中位PFS为2.0个月（95% CI ：1.83～3.29个月），安慰剂组中位PFS为1.7个月（95% CI ：1.65～1.81个月）， HR （瑞戈非尼对比安慰剂）为0.32（95% CI ：0.22～0.45）。呋喹替尼组OS有优于瑞戈非尼的趋势，但差异未达到统计学意义（ HR =0.81，95% CI ：0.60～1.10， Wald χ ²=1.81， P =0.179）。亚组分析显示，在男性患者（ HR =0.50，95% CI ：0.26～0.95， Wald χ ²=4.40， P =0.036）和KRAS野生型患者（ HR =0.39，95% CI ：0.20～0.77， Wald χ ²=7.50， P =0.006）中，呋喹替尼组PFS获益更显著。 结论： MAIC分析表明，对于既往治疗失败的mCRC患者，呋喹替尼在PFS方面优于瑞戈非尼且差异有统计学意义，在OS方面观察到数值上优势。.",
+      "practicalTakeaways": [],
+      "date": "2026 12 24",
+      "status": "New publication",
+      "references": "Zhonghua zhong liu za zhi [Chinese journal of oncology] · 2026 12 24 · PMID: 43235684 · DOI: 10.3760/cma.j.cn112152-20260417-00194",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235684/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-24T11:27:38.176Z"
+    },
+    {
+      "id": "pmid-43235353",
+      "pmid": "43235353",
+      "doi": "10.1186/s12885-026-17023-w",
+      "title": "Biweekly gemcitabine and nab-paclitaxel in advanced pancreatic cancer: a systematic review.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "BMC cancer",
+      "summary": "Pancreatic cancer is associated with high morbidity and mortality. Gemcitabine plus nab-paclitaxel (GA), along with FOLFIRINOX and NALIRIFOX, is a standard first-line treatment for advanced/metastatic pancreatic ductal adenocarcinoma (mPDAC). However, the standard GA schedule (days 1, 8, and 15 of a 28-day cycle) is associated with significant cumulative toxicity, leading to frequent dose reductions and treatment…",
+      "fullDetails": "Pancreatic cancer is associated with high morbidity and mortality. Gemcitabine plus nab-paclitaxel (GA), along with FOLFIRINOX and NALIRIFOX, is a standard first-line treatment for advanced/metastatic pancreatic ductal adenocarcinoma (mPDAC). However, the standard GA schedule (days 1, 8, and 15 of a 28-day cycle) is associated with significant cumulative toxicity, leading to frequent dose reductions and treatment discontinuation in real-world practice. A biweekly GA regimen, consisting in administering chemotherapy on days 1 and 15 of a 28-day cycle, has been explored as an alternative to improve tolerability while maintaining efficacy. This systematic review evaluates the real-world efficacy and safety of biweekly GA for advanced or mPDAC. A comprehensive search of PubMed, Embase, Web of Science, Scopus, and Cochrane databases was performed from inception through February 2026 following PRISMA guidelines. Retrospective and prospective studies comparing biweekly GA to the standard schedule were included. Two reviewers independently performed study selection, data extraction, and risk of bias assessment. Primary outcomes were overall survival (OS) and toxicity, secondary outcome was progression-free survival (PFS). Risk of bias was assessed using the ROBINS-I tool. Meta-analysis could not be performed due to data heterogeneity, therefore findings were summarized descriptively. Five retrospective studies met inclusion criteria. In studies evaluating standard-dose biweekly GA (gemcitabine 1000 mg/m² and nab-paclitaxel 125 mg/m²), median OS ranged from 9.1-10 months and median PFS from 4.8-5.4 months, comparable to historical data from the phase III MPACT trial and the control arm of the NAPOLI 3 trial. A large population-based study of elderly patients (n=1,303) reported shorter OS (7.6 months) with modified schedules, due to lower baseline performance status. Across studies, biweekly GA showed a favorable safety profile, with lower rates of grade ≥3 neutropenia, febrile neutropenia, and peripheral neuropathy compared to standard dosing. Biweekly GA appears to be a feasible and well-tolerated dosing strategy, with survival outcomes overlapping historical weekly GA cohorts in advanced or mPDAC. While prospective randomized trials are needed, the reproducibility of efficacy and tolerability findings across real-world cohorts supports biweekly GA as a viable alternative.",
+      "practicalTakeaways": [],
+      "date": "2026 12 24",
+      "status": "Guideline candidate",
+      "references": "BMC cancer · 2026 12 24 · PMID: 43235353 · DOI: 10.1186/s12885-026-17023-w",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235353/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-24T11:27:38.178Z"
+    },
+    {
+      "id": "pmid-43235077",
+      "pmid": "43235077",
+      "doi": "10.1186/s10020-026-01666-3",
+      "title": "The CD8⁺T/MDSC ratio: a novel prognostic and predictive biomarker for immunotherapy response in gastric cancer.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Molecular medicine (Cambridge, Mass.)",
+      "summary": "Immune imbalance in tumor microenvironment is closely linked to GC progression. MDSCs primarily drive immune imbalance by suppressing the anti-tumor activity of CD8⁺T cells. Notably, no prior study has explored the combination of CD8⁺T cells and MDSCs to assess the clinical prognosis or immunotherapy response in GC. PubMed and EMBASE were searched, literature screened, and 5 eligible studies included for this firs…",
+      "fullDetails": "Immune imbalance in tumor microenvironment is closely linked to GC progression. MDSCs primarily drive immune imbalance by suppressing the anti-tumor activity of CD8⁺T cells. Notably, no prior study has explored the combination of CD8⁺T cells and MDSCs to assess the clinical prognosis or immunotherapy response in GC. PubMed and EMBASE were searched, literature screened, and 5 eligible studies included for this first meta-analysis. Multiplex immunofluorescence detected the expression of CD11B, CD33, CD8, and PD-L1 in 236 GC patients. R software was used to construct the Nomogram model. Receiver operating characteristic curves, calibration curves, and decision curve analysis were applied to evaluate the accuracy, reliability, and clinical utility of the prediction model. In vitro and in vivo experiments explored the impact of MDSCs on the migration and invasion of GC cells. Multicolor flow cytometry measured the infiltration of CD8⁺T cells and MDSCs in the peripheral blood of patients with GC and GCLM. Single-cell RNA sequencing data and spatial transcriptomics data were compared to further validate the results. Meta-analysis showed high MDSC infiltration correlated with poor prognosis and advanced stage in GC patients. The AUC of the CD8⁺T/MDSC ratio for predicting OS in GC patients was significantly superior to that of CD8⁺T cells alone or MDSCs alone. A low CD8⁺T/MDSC ratio (≤ 5.38) was closely associated with lymph node metastasis and advanced TNM stage in GC patients. In vitro and in vivo experiments demonstrated MDSCs significantly enhanced the proliferation, migration, invasion, and liver metastatic capabilities of GC cells, while MDSC inhibitors reversed this pro-tumor effect. Multicolor flow cytometry indicated significantly increased MDSC infiltration and a decreased CD8⁺T/MDSC ratio in patients with liver metastasis, and scRNA-seq and spatial transcriptomics results corroborated these findings. Among GC patients treated with sintilimab, the therapeutic response rate was significantly higher in the high CD8⁺T/MDSC ratio group than in the low ratio group, establishing this ratio as the first reported composite immune biomarker for predicting sintilimab response in GC patients. This is the first study to validate the CD8⁺T/MDSC ratio as a novel, reliable predictive biomarker for GC prognosis, metastasis, and immunotherapy response.",
+      "practicalTakeaways": [],
+      "date": "2026 12 23",
+      "status": "Evidence review",
+      "references": "Molecular medicine (Cambridge, Mass.) · 2026 12 23 · PMID: 43235077 · DOI: 10.1186/s10020-026-01666-3",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235077/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-24T11:27:38.179Z"
+    },
+    {
+      "id": "pmid-43235433",
+      "pmid": "43235433",
+      "doi": "10.1186/s12957-026-04526-w",
+      "title": "Low anterior resection syndrome after intersphincteric resection for low and ultralow rectal cancer: a systematic review and meta-analysis with narrative synthesis of reported factors.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "World journal of surgical oncology",
+      "summary": "Intersphincteric resection (ISR) is an important sphincter-preserving option for low and ultralow rectal cancer. However, postoperative bowel dysfunction remains a major concern. This systematic review and meta-analysis evaluated the prevalence and severity distribution of Low Anterior Resection Syndrome (LARS) after ISR and summarized reported factors potentially associated with major LARS. Clinical studies repor…",
+      "fullDetails": "Intersphincteric resection (ISR) is an important sphincter-preserving option for low and ultralow rectal cancer. However, postoperative bowel dysfunction remains a major concern. This systematic review and meta-analysis evaluated the prevalence and severity distribution of Low Anterior Resection Syndrome (LARS) after ISR and summarized reported factors potentially associated with major LARS. Clinical studies reporting ISR-specific LARS score data after surgery for low or ultralow rectal cancer were included. The primary outcome was the pooled prevalence of LARS severity (major, minor, no). Random-effects models were used to estimate pooled prevalence. Reported factors potentially associated with major LARS were synthesized narratively because of heterogeneous reporting. Risk of bias was assessed using the JBI checklist and QUIPS. Eighteen studies including 1,337 ISR patients were included, of whom 1,141 had postoperative LARS score data. The pooled prevalence (18 studies) of major LARS was 46% (95%CI, 33%-60%; I²= 97.05%). The pooled prevalence (13 studies) of minor LARS was 25% (95%CI, 17%-33%; I²= 87.20%), and the pooled prevalence (13 studies) of no LARS was 37% (95%CI, 24%-49%; I²=9 4.71%). Narrative synthesis identified several reported factors associated with LARS burden, including distal tumor location, low anastomotic level, chemoradiotherapy, reconstruction/anastomotic technique, and timing of functional assessment. Major LARS was estimated to affect nearly half of patients after ISR for low and ultralow rectal cancer. Reported associated factors were inconsistent and should be considered hypothesis-generating. Standardized ISR-specific LARS score reporting and prospective studies evaluating predictors of postoperative bowel dysfunction are needed.",
+      "practicalTakeaways": [],
+      "date": "2026 12 24",
+      "status": "Evidence review",
+      "references": "World journal of surgical oncology · 2026 12 24 · PMID: 43235433 · DOI: 10.1186/s12957-026-04526-w",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235433/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-24T11:27:38.180Z"
     }
   ]
 }
