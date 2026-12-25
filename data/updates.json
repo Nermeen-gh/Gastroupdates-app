@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24",
+  "lastChecked": "2026-12-25",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15509,6 +15509,42 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43235433/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-24T11:27:38.180Z"
+    },
+    {
+      "id": "pmid-43238005",
+      "pmid": "43238005",
+      "doi": "10.3390/curroncol33120733",
+      "title": "Diaphragmatic Peritoneal Stripping Versus Full-Thickness Diaphragmatic Resection During Cytoreductive Surgery for Advanced and Recurrent Epithelial Ovarian, Fallopian Tube and Primary Peritoneal Carcinoma: A Systematic Review.",
+      "topic": "check",
+      "category": "Gastroenterology",
+      "source": "Current oncology (Toronto, Ont.)",
+      "summary": "Diaphragmatic involvement can prevent complete cytoreduction in advanced or recurrent epithelial ovarian, fallopian tube, and primary peritoneal carcinoma. This systematic review compared diaphragmatic peritoneal stripping with full-thickness diaphragmatic resection, focusing on thoracic morbidity, cytoreductive completeness, survival, and thoracic-drainage strategy. PubMed/MEDLINE was searched from inception to 2…",
+      "fullDetails": "Diaphragmatic involvement can prevent complete cytoreduction in advanced or recurrent epithelial ovarian, fallopian tube, and primary peritoneal carcinoma. This systematic review compared diaphragmatic peritoneal stripping with full-thickness diaphragmatic resection, focusing on thoracic morbidity, cytoreductive completeness, survival, and thoracic-drainage strategy. PubMed/MEDLINE was searched from inception to 23 August 2026, and full-text retrieval was audited again on 25 August 2026. Eligible reports included at least 20 patients undergoing diaphragmatic surgery and reported technique-specific perioperative or oncological outcomes. Twenty-three studies were included: 22 observational studies and one randomized drainage trial. Twenty-two provided a recoverable total of 2644 patients undergoing diaphragmatic surgery. Comparative observational cohorts generally reported more pleural effusion and drainage after full-thickness resection, with substantial variation by surveillance and drainage policy; most reported effusions were radiological findings, and where the distinction could be made, effusion requiring thoracentesis or chest-tube placement was considerably less frequent than effusion detected on imaging. In the randomized trial, intra-operative thoracostomy after unilateral resection reduced moderate/large effusion from 65.9% to 18.2%. Reported complete-cytoreduction rates were similar or numerically higher after resection, without adjustment for disease burden, and perioperative mortality was low, but technique was selected according to invasion depth, so every technique comparison was confounded by indication and survival data were sparse and unadjusted. Both operations are feasible when selected according to invasion depth; the available evidence does not establish the superiority of either technique and is insufficient to determine whether technique independently influences cytoreductive completeness or survival. Full-thickness resection warrants proactive thoracic planning. The strongest randomized evidence concerns thoracostomy after resection, not the choice of technique, and derives from a single center; broader comparative evidence remains heterogeneous.",
+      "practicalTakeaways": [],
+      "date": "2026 12 24",
+      "status": "Clinical trial",
+      "references": "Current oncology (Toronto, Ont.) · 2026 12 24 · PMID: 43238005 · DOI: 10.3390/curroncol33120733",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43238005/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-25T11:30:12.571Z"
+    },
+    {
+      "id": "pmid-43237998",
+      "pmid": "43237998",
+      "doi": "10.3390/curroncol33120726",
+      "title": "MR and CT Radiomics in Predicting Response to Neoadjuvant Therapy in Esophageal Cancer: A Systematic Review and Meta-Analysis.",
+      "topic": "keep",
+      "category": "Gastroenterology",
+      "source": "Current oncology (Toronto, Ont.)",
+      "summary": "Accurate prediction of pathologic complete response (pCR) after neoadjuvant therapy in esophageal cancer is clinically important for treatment planning. Radiomics has emerged as a noninvasive approach to extract quantitative imaging features for response prediction, but its overall performance remains uncertain. A systematic review and meta-analysis was conducted following PRISMA guidelines. PubMed, EMBASE, and CE…",
+      "fullDetails": "Accurate prediction of pathologic complete response (pCR) after neoadjuvant therapy in esophageal cancer is clinically important for treatment planning. Radiomics has emerged as a noninvasive approach to extract quantitative imaging features for response prediction, but its overall performance remains uncertain. A systematic review and meta-analysis was conducted following PRISMA guidelines. PubMed, EMBASE, and CENTRAL databases were searched from database inception to 25 September 2025. Studies evaluating CT- or MRI-based radiomics models for predicting reported pathological response after neoadjuvant treatment in esophageal cancer were included. Pooled sensitivity, specificity, and diagnostic odds ratio (DOR) were calculated using a bivariate random-effects model, and hierarchical summary receiver operating characteristic (HSROC) analysis was performed. Twenty-four studies comprising 1437 patients were included in the systematic review; 19 contributed to the main quantitative synthesis. Across the review, 505 patients met the original studies' responder definitions, which were not uniformly restricted to pCR. For the study-defined pathological response categories, the pooled sensitivity and specificity were 0.80 (95% confidence interval [CI]: 0.76-0.84) and 0.78 (95% CI: 0.73-0.82), respectively, with a DOR of 14.21 (95% CI: 9.99-20.21). Subgroup analyses showed numerically similar pooled estimates for CT- and MRI-based imaging models, with a trend toward higher sensitivity and DOR in MRI-based models, although both modality subgroups were small, particularly MRI. The exploratory synthesis suggests discriminatory ability for study-defined pathological response; because outcome definitions and imaging approaches differed, these estimates cannot be interpreted as pCR-specific accuracy. These models are not established as standalone tools for treatment or surgery decisions. Further large-scale, prospective, and standardized studies are required to validate these findings and support clinical translation.",
+      "practicalTakeaways": [],
+      "date": "2026 12 24",
+      "status": "Guideline candidate",
+      "references": "Current oncology (Toronto, Ont.) · 2026 12 24 · PMID: 43237998 · DOI: 10.3390/curroncol33120726",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43237998/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-25T11:30:12.571Z"
     }
   ]
 }
