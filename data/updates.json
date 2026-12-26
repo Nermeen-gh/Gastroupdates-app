@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-25",
+  "lastChecked": "2026-12-26",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15545,6 +15545,24 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43237998/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-25T11:30:12.571Z"
+    },
+    {
+      "id": "pmid-43241484",
+      "pmid": "43241484",
+      "doi": "10.1097/QCO.0000000000001256",
+      "title": "Managing hepatitis B virus in people with HIV on long-acting injectable antiretroviral therapy.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Current opinion in infectious diseases",
+      "summary": "Long-acting injectable HIV treatment offers an alternative to daily pills, but stopping tenofovir may leave some people without treatment or protection against hepatitis B virus (HBV). This review summarizes emerging HBV outcomes with cabotegravir/rilpivirine (CAB/RPV) and lenacapavir-containing regimens in people with HIV and addresses practical considerations for assessment, treatment, surveillance, vaccination,…",
+      "fullDetails": "Long-acting injectable HIV treatment offers an alternative to daily pills, but stopping tenofovir may leave some people without treatment or protection against hepatitis B virus (HBV). This review summarizes emerging HBV outcomes with cabotegravir/rilpivirine (CAB/RPV) and lenacapavir-containing regimens in people with HIV and addresses practical considerations for assessment, treatment, surveillance, vaccination, and shared decision-making. Recent cohorts and a systematic review have reported low-level HBV DNA detection, HBsAg seroreversion, hepatitis flares, delayed HBV reactivation, and incident HBV infection after transition to long-acting or tenofovir-sparing antiretroviral therapy. Chronic HBV and prior HBV exposure require different approaches. People who are HBsAg-positive require uninterrupted HBV-active therapy; CAB/RPV can be used only if tenofovir or entecavir is continued in parallel. Among people who are HBsAg-negative and anti-HBc-positive, clinically significant HBV reactivation appears uncommon, but scheduled HBV virologic monitoring detects more subclinical events than ALT-triggered surveillance alone, and risk prediction remains imprecise. Tenofovir-sparing therapy may therefore be considered for selected individuals with prior HBV exposure through shared decision-making and risk-stratified surveillance. Safe implementation of long-acting or tenofovir-sparing antiretroviral therapy combines triple-panel HBV serology with careful review of longitudinal HBV history and a clear plan for treatment or prevention. People who are HBsAg-positive require continuous HBV-active therapy, prior HBV exposure warrants individualized surveillance, and susceptible individuals need vaccination with documented response. Longitudinal studies are needed to define the clinical significance of subclinical HBV viremia, improve risk prediction and support equitable access to long-acting HIV treatment without compromising HBV prevention or care.",
+      "practicalTakeaways": [],
+      "date": "2026 12 25",
+      "status": "Evidence review",
+      "references": "Current opinion in infectious diseases · 2026 12 25 · PMID: 43241484 · DOI: 10.1097/QCO.0000000000001256",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241484/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-26T10:57:52.753Z"
     }
   ]
 }
