@@ -14898,8 +14898,9 @@
       "status": "Evidence review",
       "references": "Journal of gastrointestinal cancer · 2026 12 18 · PMID: 43203315 · DOI: 10.1007/s12029-026-01630-8",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43203315/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.726Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.726Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43202579",
@@ -14916,8 +14917,9 @@
       "status": "Guideline candidate",
       "references": "Revista espanola de salud publica · 2026 12 18 · PMID: 43202579",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43202579/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43207747",
@@ -14934,8 +14936,9 @@
       "status": "Guideline candidate",
       "references": "Frontiers in nutrition · 2026 12 18 · PMID: 43207747 · DOI: 10.3389/fnut.2026.1885121",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43207747/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43207117",
@@ -14952,8 +14955,9 @@
       "status": "Clinical trial",
       "references": "Colorectal disease : the official journal of the Association of Coloproctology of Great Britain and Ireland · 2026 12 18 · PMID: 43207117 · DOI: 10.1111/codi.70709",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43207117/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43206723",
@@ -15008,8 +15012,9 @@
       "status": "Evidence review",
       "references": "Nature communications · 2026 12 18 · PMID: 43206400 · DOI: 10.1038/s41467-026-78644-0",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206400/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43206836",
@@ -15045,8 +15050,9 @@
       "status": "Evidence review",
       "references": "Harm reduction journal · 2026 12 18 · PMID: 43206989 · DOI: 10.1186/s12954-026-01550-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43206989/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-19T10:01:01.727Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-19T10:01:01.727Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43199632",
@@ -15139,8 +15145,9 @@
       "status": "Guideline candidate",
       "references": "BJS open · 2026 12 19 · PMID: 43209827 · DOI: 10.1093/bjsopen/zrag208",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43209827/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-20T10:07:11.981Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-20T10:07:11.981Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43206575",
@@ -15214,8 +15221,9 @@
       "status": "Clinical trial",
       "references": "BMJ open · 2026 12 21 · PMID: 43223591 · DOI: 10.1136/bmjopen-2026-118032",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43223591/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.651Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-22T11:34:24.651Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43217613",
@@ -15289,8 +15297,9 @@
       "status": "Guideline candidate",
       "references": "Diseases of the esophagus : official journal of the International Society for Diseases of the Esophagus · 2026 12 21 · PMID: 43222495 · DOI: 10.1093/dote/doag143",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43222495/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.652Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-22T11:34:24.652Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43224450",
@@ -15326,8 +15335,9 @@
       "status": "Evidence review",
       "references": "BMC veterinary research · 2026 12 22 · PMID: 43224369 · DOI: 10.1186/s12917-026-05979-7",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43224369/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-22T11:34:24.652Z"
+      "reviewStatus": "rejected",
+      "discoveredAt": "2026-12-22T11:34:24.652Z",
+      "reviewedAt": "2026-12-26T13:05:48.348Z"
     },
     {
       "id": "pmid-43224181",
