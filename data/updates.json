@@ -15445,8 +15445,9 @@
       "status": "Guideline candidate",
       "references": "Systematic reviews · 2026 12 23 · PMID: 43229352 · DOI: 10.1186/s13643-026-03263-1",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43229352/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-23T11:27:51.714Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-23T11:27:51.714Z",
+      "reviewedAt": "2026-12-27T13:51:28.770Z"
     },
     {
       "id": "pmid-43235684",
@@ -15571,8 +15572,9 @@
       "status": "Evidence review",
       "references": "Current opinion in infectious diseases · 2026 12 25 · PMID: 43241484 · DOI: 10.1097/QCO.0000000000001256",
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43241484/",
-      "reviewStatus": "pending",
-      "discoveredAt": "2026-12-26T10:57:52.753Z"
+      "reviewStatus": "approved",
+      "discoveredAt": "2026-12-26T10:57:52.753Z",
+      "reviewedAt": "2026-12-27T13:51:28.771Z"
     }
   ]
 }
