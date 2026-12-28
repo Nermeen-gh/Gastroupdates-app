@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-28",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15575,6 +15575,42 @@
       "reviewStatus": "approved",
       "discoveredAt": "2026-12-26T10:57:52.753Z",
       "reviewedAt": "2026-12-27T13:51:28.771Z"
+    },
+    {
+      "id": "pmid-43244029",
+      "pmid": "43244029",
+      "doi": "10.1002/cam4.72582",
+      "title": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Cancer medicine",
+      "summary": "Hepatocellular carcinoma (HCC) is a leading cause of cancer-related deaths worldwide. Cardiac metastasis from HCC is rare and complicates diagnosis and management. To describe the clinical features, anatomical extent and outcome of HCC with documented intracardiac involvement and, separately, with tumor thrombus confined to the inferior vena cava (IVC), and to estimate mortality at fixed time points and the case f…",
+      "fullDetails": "Hepatocellular carcinoma (HCC) is a leading cause of cancer-related deaths worldwide. Cardiac metastasis from HCC is rare and complicates diagnosis and management. To describe the clinical features, anatomical extent and outcome of HCC with documented intracardiac involvement and, separately, with tumor thrombus confined to the inferior vena cava (IVC), and to estimate mortality at fixed time points and the case fatality rate (CFR). PubMed, Scopus, and Embase were searched, with citation and manual searching. Mortality at 6 and 12 months was estimated by Kaplan-Meier analysis. The CFR was pooled with random-effects models, and the effect of missing vital status was bounded. A total of 474 studies described 3256 patients: 663 (20.4%) with documented intracardiac involvement and 2577 (79.1%) with IVC-only thrombus. Mean age was 58.7 ± 14.4 years (567 of 581 individually described patients); 89.7% were male. Vital status was not reported for 1621 patients (49.8%; 28.5% with intracardiac involvement). With intracardiac involvement (260 patients), Kaplan-Meier mortality was 49.7% (95% CI 43.7-56.2) at 6 months and 61.1% (95% CI 54.9-67.4) at 12 months, versus 19.0% (95% CI 12.8-27.6) and 28.9% (95% CI 21.3-38.6) with IVC-only thrombus (118 patients). Of the intracardiac patients with a linkable outcome, 74.7% (292/391) had died at the last report (44.0%-85.1% if all others were alive or dead). The pooled CFR, without a fixed time horizon, was 0.88 (95% CI 0.81-0.94; I 2 92%). Intracardiac extension of HCC carries a high short-term mortality, with about half of the reported patients dead within 6 months; IVC-only thrombus has a markedly better reported course. Because outcome data are missing for half of the reported patients and follow-up is not standardized, the pooled case fatality is descriptive, and prospective registries with standardized follow-up are needed.",
+      "practicalTakeaways": [],
+      "date": "2026 12 27",
+      "status": "Evidence review",
+      "references": "Cancer medicine · 2026 12 27 · PMID: 43244029 · DOI: 10.1002/cam4.72582",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244029/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-28T13:03:02.144Z"
+    },
+    {
+      "id": "pmid-43244248",
+      "pmid": "43244248",
+      "doi": "10.3760/cma.j.cn501113-20260704-00266",
+      "title": "[Expert guidance on the clinical application of serum HBV RNA (2026 version)].",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology",
+      "summary": "In recent years, the molecular biological characteristics and clinical value of serum HBV RNA have gradually become clearer with the increasing use of quantitative serum HBV RNA assays in clinical practice. However, a systematic guidance document on how to apply this type of novel biomarker in a standardized and effective manner in the diagnosis and treatment of chronic HBV infection is still lacking pragmatically…",
+      "fullDetails": "In recent years, the molecular biological characteristics and clinical value of serum HBV RNA have gradually become clearer with the increasing use of quantitative serum HBV RNA assays in clinical practice. However, a systematic guidance document on how to apply this type of novel biomarker in a standardized and effective manner in the diagnosis and treatment of chronic HBV infection is still lacking pragmatically. Therefore, an expert panel in this related field formulated the Expert Guidance on the Clinical Application of Serum HBV RNA (2026 Version) to promote its rational use and assist clinicians in effectively integrating it into diagnostic and therapeutic decision-making. This guidance aims to systematically review the clinical application value of serum HBV RNA in various clinical settings and put forward recommendations so as to offer clinicians a scientific basis and practical guidance to further optimize the diagnosis and therapeutic management of chronic HBV infection. 近年来，血清乙型肝炎病毒（HBV）RNA的分子生物学特征及其临床价值已逐步明确。然而，在慢性HBV感染诊疗实践中，如何规范、有效地应用这一新型生物标志物，仍缺乏系统性的指导文件。随着血清HBV RNA定量检测试剂盒在临床中的逐步推广，为促进其合理应用并帮助临床医师将其有效整合到诊疗决策中，相关领域专家组制定了《血清HBV RNA临床应用专家指导意见（2026年版）》。该指导意见旨在系统梳理血清HBV RNA在不同临床场景中的应用价值，提出具体可行的临床应用建议，以期为临床医师提供科学依据和实践指导，进一步优化慢性HBV感染的诊疗管理。.",
+      "practicalTakeaways": [],
+      "date": "2026 12 28",
+      "status": "Guideline candidate",
+      "references": "Zhonghua gan zang bing za zhi = Zhonghua ganzangbing zazhi = Chinese journal of hepatology · 2026 12 28 · PMID: 43244248 · DOI: 10.3760/cma.j.cn501113-20260704-00266",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244248/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-28T13:03:02.145Z"
     }
   ]
 }
