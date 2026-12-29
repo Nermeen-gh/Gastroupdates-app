@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-28",
+  "lastChecked": "2026-12-29",
   "items": [
     {
       "id": "pmid-42486794",
@@ -15611,6 +15611,42 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43244248/",
       "reviewStatus": "pending",
       "discoveredAt": "2026-12-28T13:03:02.145Z"
+    },
+    {
+      "id": "pmid-43250017",
+      "pmid": "43250017",
+      "doi": "10.1371/journal.pone.0364423",
+      "title": "Hepatitis E virus and Guillain-Barré syndrome: A systematic review.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "PloS one",
+      "summary": "Hepatitis E virus (HEV) infection is increasingly recognized to cause extrahepatic complications, particularly neurological disorders. Guillain-Barré syndrome (GBS) has been repeatedly reported in association with acute HEV infection, but published evidence remains limited to case reports and small series with heterogeneous clinical details. We conducted a systematic review to consolidate available evidence and be…",
+      "fullDetails": "Hepatitis E virus (HEV) infection is increasingly recognized to cause extrahepatic complications, particularly neurological disorders. Guillain-Barré syndrome (GBS) has been repeatedly reported in association with acute HEV infection, but published evidence remains limited to case reports and small series with heterogeneous clinical details. We conducted a systematic review to consolidate available evidence and better define the clinical profile, severity patterns, and prognostic indicators of HEV-associated GBS. We performed a PRISMA-compliant systematic review across four databases from their inception through August 1, 2026. Eligible reports included patients with confirmed acute HEV infection and clinically and neurophysiologically supported GBS with a clear temporal association. Cases with alternative established GBS triggers or insufficient diagnostic data were excluded. Data on demographics, hepatic and neurologic features, electrophysiology, laboratory findings, treatment, and outcomes were extracted and synthesized. Twenty-six studies comprising 42 patients met the inclusion criteria. Mean age clustered in the sixth decade, with male predominance. 28% of patients lacked preceding hepatic or systemic symptoms. Sensory deficits (69%) and cranial nerve involvement (≈50%) were common. Almost half reached a Guillain-Barré disability score ≥4 at nadir. Acute inflammatory demyelinating polyneuropathy was the predominant electrophysiological subtype, although axonal variants were observed and were more frequently associated with marked hepatic involvement and detectable HEV RNA. Mechanical ventilation was required in 19% of cases. Cranial nerve involvement andsevere disability at nadir were significantly associated with ventilatory support necessity. Geographic differences were observed, with European cases tending to be older and more often asymptomatic hepatically, while Asian/African cases showed more overt hepatic dysfunction. Among cases with available follow-up, nearly two-thirds achieved full recovery within six months. HEV-associated GBS demonstrates a heterogeneous but recognizable clinical pattern, frequently with sensory and cranial nerve involvement and a substantial risk of severe disability and respiratory failure. A notable proportion of patients lack overt hepatic symptoms. Certain clinical and hepatic features may help identify higher-risk cases. Larger prospective studies are needed to clarify mechanisms, validate prognostic markers, and guide management strategies.",
+      "practicalTakeaways": [],
+      "date": "2026 12 28",
+      "status": "Evidence review",
+      "references": "PloS one · 2026 12 28 · PMID: 43250017 · DOI: 10.1371/journal.pone.0364423",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43250017/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-29T12:30:26.565Z"
+    },
+    {
+      "id": "pmid-43247026",
+      "pmid": "43247026",
+      "doi": "10.3389/fphar.2026.1895477",
+      "title": "The pharmacological effects and mechanisms of action of Kaempferol-3-O-β-rutinoside in the treatment of cardiovascular-liver-metabolic syndemic: a scoping review.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in pharmacology",
+      "summary": "Cardiovascular-liver-metabolic syndromic (CLM) is a group of interrelated conditions, including cardiovascular disease (CVD) diabetes mellitus (DM), obesity, and liver disease, with inflammation serving as their common pathological basis. Kaempferol-3-O-β-rutinoside (K3R) occurs in medicinal plants with documented ethnomedical uses, including Carthamus tinctorius L. (safflower), traditionally used in Chinese medic…",
+      "fullDetails": "Cardiovascular-liver-metabolic syndromic (CLM) is a group of interrelated conditions, including cardiovascular disease (CVD) diabetes mellitus (DM), obesity, and liver disease, with inflammation serving as their common pathological basis. Kaempferol-3-O-β-rutinoside (K3R) occurs in medicinal plants with documented ethnomedical uses, including Carthamus tinctorius L. (safflower), traditionally used in Chinese medicine for pain and inflammatory conditions, and Tetrastigma hemsleyanum Diels et Gilg (Sanyeqing), traditionally used for fever. These traditional uses provide an ethnopharmacological context for investigating K3R. Preclinical studies have shown that K3R possesses anti-inflammatory, hypoglycemic, cardioprotective, hepatoprotective, and anti-obesity activities, demonstrating significant potential for improving CLM; however, the existing evidence remains fragmented, and its mechanisms of action have not yet been integrated. This scoping review aims to map and summarize the available preclinical evidence on K3R in improving cardiovascular-liver-metabolic syndrome, with mechanistic findings considered as supporting information. A comprehensive literature search was conducted in PubMed, Web of Science, Embase, CINAHL, and the Cochrane Library from database inception to July 2026. A combination of Medical Subject Headings (MeSH) and free-text terms was used. The search strategy incorporated Boolean operators (\"AND\", \"OR\", and \"NOT\") to combine the following keywords: (\"Kaempferol-3-O-rutinoside\" OR \"Kaempferol-3-O-β-rutinoside\" OR ″K3R″) AND (\"oxidative stress\" OR inflammation OR obesity OR diabetes mellitus OR cardiovascular disease OR liver disease OR metabolic dysfunction-associated fatty liver disease OR metabolic syndrome). Studies investigating the pharmacological activities and molecular mechanisms of K3R in these disease contexts were included. A total of 1,484 records were identified, and 25 studies were included, comprising 10 in vivo studies, 13 in vitro studies, and 2 mixed in vivo / in vitro studies. The included studies reported antioxidant, anti-inflammatory, cardioprotective, glucose-regulating, anti-obesity, and hepatoprotective effects of K3R in experimental systems. Associated mechanistic findings concerned oxidative stress, inflammatory responses, glucose and lipid metabolism, and cellular homeostasis. The evidence was exclusively preclinical and heterogeneous across experimental models and study designs. This scoping review summarizes the reported pharmacological effects of K3R in preclinical models relevant to cardiometabolic and liver diseases, including effects on oxidative stress, inflammation, and metabolic regulation. The evidence is heterogeneous across experimental models and study designs, limiting the conclusions that can be drawn. Although a published SwissADME analysis reported no PAINS alerts for K3R, this computational finding does not exclude nonspecific interactions or assay interference. Reported changes in signaling pathways therefore should not be interpreted as confirmation of direct molecular target engagement or a specific multi-target mechanism. The evidence included in this review does not establish clinical benefits. Further research should prioritize assay-specific interference controls, orthogonal validation, causal mechanistic studies, and pharmacokinetic and safety characterization to determine the physiological relevance of the reported effects and assess whether clinical investigation is warranted.",
+      "practicalTakeaways": [],
+      "date": "2026 12 28",
+      "status": "New publication",
+      "references": "Frontiers in pharmacology · 2026 12 28 · PMID: 43247026 · DOI: 10.3389/fphar.2026.1895477",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43247026/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2026-12-29T12:30:26.566Z"
     }
   ]
 }
