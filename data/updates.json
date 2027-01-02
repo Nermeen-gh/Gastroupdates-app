@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01",
+  "lastChecked": "2027-01-02",
   "items": [
     {
       "id": "pmid-42486794",
@@ -16007,6 +16007,24 @@
       "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43263840/",
       "reviewStatus": "pending",
       "discoveredAt": "2027-01-01T12:46:47.412Z"
+    },
+    {
+      "id": "pmid-43264440",
+      "pmid": "43264440",
+      "doi": "10.3389/fphar.2026.2016539",
+      "title": "Preclinical evidence for baicalin in experimental nonalcoholic fatty liver disease: a systematic review and meta-analysis.",
+      "topic": "keep",
+      "category": "Hepatology",
+      "source": "Frontiers in pharmacology",
+      "summary": "Experimental studies have reported beneficial effects of baicalin in nonalcoholic fatty liver disease (NAFLD), but the magnitude and consistency of the evidence remain uncertain. Systematic review and meta-analysis of controlled animal studies. We evaluated baicalin in animal models of NAFLD and whether biochemical changes were accompanied by histological and molecular changes. Eight English- and Chinese-language…",
+      "fullDetails": "Experimental studies have reported beneficial effects of baicalin in nonalcoholic fatty liver disease (NAFLD), but the magnitude and consistency of the evidence remain uncertain. Systematic review and meta-analysis of controlled animal studies. We evaluated baicalin in animal models of NAFLD and whether biochemical changes were accompanied by histological and molecular changes. Eight English- and Chinese-language databases were searched from inception to 31 August 2026. Controlled animal studies evaluating baicalin alone or in combination with another intervention against an appropriate comparator were included. Continuous outcomes were synthesized using mean differences (MDs) or standardized mean differences (SMDs), as appropriate, in random-effects models with restricted maximum-likelihood estimation and Hartung-Knapp adjustment. Risk of bias was assessed using SYRCLE's tool for animal studies. Fifteen reports comprising 16 independent experiments were included. Baicalin reduced serum alanine aminotransferase (ALT; SMD = -3.54, 95% CI -5.22 to -1.86), serum aspartate aminotransferase (AST; SMD = -3.30, 95% CI -4.77 to -1.83), hepatic triglycerides (SMD = -2.07, 95% CI -3.22 to -0.92), the NAFLD activity score (NAS; SMD = -2.87, 95% CI -4.26 to -1.48), and hepatic malondialdehyde (MDA; SMD = -2.71, 95% CI -3.40 to -2.02). It increased hepatic glutathione (GSH; SMD = 3.13, 95% CI 0.57-5.68) and superoxide dismutase (SOD; SMD = 1.99, 95% CI 1.17-2.81). Leave-one-out analyses retained significance for ALT, AST, hepatic TG, NAS, MDA, and SOD, but not consistently for GSH. Heterogeneity was substantial for several outcomes. The 95% prediction intervals crossed the null for ALT and AST, and trim-and-fill attenuated the ALT estimate from SMD -3.54 to -2.23. Baicalin showed favorable effects on biochemical liver injury, hepatic lipid accumulation, NAS, and selected oxidative-stress markers in animal models of NAFLD. However, substantial heterogeneity and prediction intervals crossing the null for ALT and AST warrant cautious interpretation. The limited evidence for some outcomes and the lack of robustness of GSH also limit confidence. Further preclinical studies are needed to confirm these effects and establish whether they vary by dose or treatment duration before clinical translation can be considered. https://www.crd.york.ac.uk/PROSPERO/display_record.php?RecordID=CRD420261500854, Identifier CRD420261500854.",
+      "practicalTakeaways": [],
+      "date": "2027 01 01",
+      "status": "Evidence review",
+      "references": "Frontiers in pharmacology · 2027 01 01 · PMID: 43264440 · DOI: 10.3389/fphar.2026.2016539",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43264440/",
+      "reviewStatus": "pending",
+      "discoveredAt": "2027-01-02T11:28:03.024Z"
     }
   ]
 }
